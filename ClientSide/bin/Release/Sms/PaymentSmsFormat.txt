@@ -1,0 +1,1 @@
+Dear <<Name>>, your payment of Rs. <<Fee>> has been successfully processed on <<Date>>. Your outstanding amount is now Rs. <<Outdue>>. Thank you! - TWOCQR

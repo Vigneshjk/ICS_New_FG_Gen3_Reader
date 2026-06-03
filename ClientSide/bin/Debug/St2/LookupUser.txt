@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<NCIPMessage xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema" version="http://www.niso.org/schemas/ncip/v2_02/ncip_v2_02.xsd" xmlns="http://www.niso.org/2008/ncip">
+    <LookupUser>
+        <InitiationHeader>
+            <FromSystemId Scheme=""></FromSystemId>
+            <FromAgencyId>
+                <AgencyId Scheme=""></AgencyId>
+            </FromAgencyId>
+            <ToSystemId Scheme=""></ToSystemId>
+            <ToAgencyId>
+                <AgencyId Scheme=""></AgencyId>
+            </ToAgencyId>
+        </InitiationHeader>
+        <LoanedItemsDesired />
+        <UserFiscalAccountDesired />
+        <UserId>
+            <AgencyId Scheme=""><<BranchCode>></AgencyId>
+            <UserIdentifierValue><<PatronId>></UserIdentifierValue>
+        </UserId>
+        <UserElementType Scheme="">Date Of Birth</UserElementType>
+        <UserElementType Scheme="">Name Information</UserElementType>
+        <UserElementType Scheme="">User Address Information</UserElementType>
+        <UserElementType Scheme="">User Privilege</UserElementType>
+    </LookupUser>
+</NCIPMessage>

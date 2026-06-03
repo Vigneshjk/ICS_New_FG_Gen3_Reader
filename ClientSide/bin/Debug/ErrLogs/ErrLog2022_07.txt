@@ -1,0 +1,20 @@
+( 20/07/2022 11:22:20 ) - EcoSi1002:-System.Net.Sockets.SocketException (0x80004005): The requested address is not valid in its context 0.0.0.0:0
+   at System.Net.Sockets.Socket.DoConnect(EndPoint endPointSnapshot, SocketAddress socketAddress)
+   at System.Net.Sockets.Socket.Connect(EndPoint remoteEP)
+   at _2CQR.SipL1.ConnectSocket()
+( 20/07/2022 11:22:27 ) - EcoSi1002:-System.Net.Sockets.SocketException (0x80004005): The requested address is not valid in its context 0.0.0.0:0
+   at System.Net.Sockets.Socket.DoConnect(EndPoint endPointSnapshot, SocketAddress socketAddress)
+   at System.Net.Sockets.Socket.Connect(EndPoint remoteEP)
+   at _2CQR.SipL1.ConnectSocket()
+( 20/07/2022 11:22:32 ) - EcoSi1002:-System.Net.Sockets.SocketException (0x80004005): The requested address is not valid in its context 0.0.0.0:0
+   at System.Net.Sockets.Socket.DoConnect(EndPoint endPointSnapshot, SocketAddress socketAddress)
+   at System.Net.Sockets.Socket.Connect(EndPoint remoteEP)
+   at _2CQR.SipL1.ConnectSocket()
+( 20/07/2022 11:22:41 ) - EcoSi1002:-System.Net.Sockets.SocketException (0x80004005): The requested address is not valid in its context 0.0.0.0:0
+   at System.Net.Sockets.Socket.DoConnect(EndPoint endPointSnapshot, SocketAddress socketAddress)
+   at System.Net.Sockets.Socket.Connect(EndPoint remoteEP)
+   at _2CQR.SipL1.ConnectSocket()
+( 20/07/2022 11:23:41 ) - EcoSi1002:-System.Net.Sockets.SocketException (0x80004005): The requested address is not valid in its context 0.0.0.0:0
+   at System.Net.Sockets.Socket.DoConnect(EndPoint endPointSnapshot, SocketAddress socketAddress)
+   at System.Net.Sockets.Socket.Connect(EndPoint remoteEP)
+   at _2CQR.SipL1.ConnectSocket()

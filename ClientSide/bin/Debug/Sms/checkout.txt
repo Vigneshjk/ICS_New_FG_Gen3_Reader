@@ -1,0 +1,1 @@
+Dear <<Name>>, you have been issued item(s) <<Book No>> and it is due on <<Due Date>>.

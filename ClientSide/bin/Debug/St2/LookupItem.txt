@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<NCIPMessage xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema" version="http://www.niso.org/schemas/ncip/v2_02/ncip_v2_02.xsd" xmlns="http://www.niso.org/2008/ncip">
+    <LookupItem>
+        <InitiationHeader>
+            <FromSystemId Scheme=""></FromSystemId>
+            <FromAgencyId>
+                <AgencyId Scheme=""></AgencyId>
+            </FromAgencyId>
+            <ToSystemId Scheme=""></ToSystemId>
+            <ToAgencyId>
+                <AgencyId Scheme=""></AgencyId>
+            </ToAgencyId>
+        </InitiationHeader>
+        <ItemId>
+             <ItemIdentifierValue><<ItemId>></ItemIdentifierValue>
+        </ItemId>
+        <CurrentBorrowerDesired />
+        <CurrentRequestersDesired />
+        <ItemElementType Scheme="">Bibliographic Description</ItemElementType>
+        <ItemElementType Scheme="">Circulation Status</ItemElementType>
+        <ItemElementType Scheme="">Electronic Resource</ItemElementType>
+        <ItemElementType Scheme="">Hold Queue Length</ItemElementType>
+        <ItemElementType Scheme="">Item Description</ItemElementType>
+        <ItemElementType Scheme="">Item Use Restriction Type</ItemElementType>
+        <ItemElementType Scheme="">Location</ItemElementType>
+        <ItemElementType Scheme="">Physical Condition</ItemElementType>
+    </LookupItem>
+</NCIPMessage>

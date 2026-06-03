@@ -1,0 +1,34 @@
+﻿using System;
+using System.Collections.Generic;
+using System.Linq;
+using System.Text;
+
+namespace _2CQR
+{
+    public class DBLog : InterLogMethod
+    {
+        string[] functionality = new string[] { "Issue", "Return", "Accounts", "Renew" };
+
+        public virtual void logdata(string data)
+        {
+            DemoSql sql = new DemoSql();
+            DC.Sqlsts = false;
+            sql.sqlFunction("Insert into ICSlog (functionality,itemid,patronid,title,duedate,status,remarks,transtime,system,username) values ('" + functionality[DC.Functionality] + "','" + DC.ItemId + "','" + DC.dpID + "',N'" + DC.TitleId + "','" + DC.ItemDueDate + "','" + DC.ItemSts + "','" + DC.ItemErr + "','" + DateTime.Now.ToString("yyyy-MM-dd HH:mm:ss") + "','" + DC.dAHolder[(int)DC.dAName.TerminalID2] + "','" + DC.usernameDB + "')", "Insert");
+ if (DC.dAHolder[(int)DC.dAName.KohaUpdate] == "Y")
+            {
+                MySqlL1 mySqlL1 = new MySqlL1();
+                if (mySqlL1.initConnection())
+                {
+                    string insertQuery = "Insert into ICSlog (functionality,itemid,patronid,title,duedate,status,remarks,transtime,`system`,username) " +
+                         "values ('" + functionality[DC.Functionality] + "','" + DC.ItemId + "','" + DC.dpID + "',N'" + DC.TitleId + "','" + DC.ItemDueDate + "','" + DC.ItemSts + "','" + DC.ItemErr + "','" + DateTime.Now.ToString("yyyy-MM-dd HH:mm:ss") + "','" + DC.dAHolder[(int)DC.dAName.TerminalID2] + "','" + DC.usernameDB + "')";
+                    mySqlL1.MySqlFunction(insertQuery, "Insert");
+                }
+            }
+        }
+
+        public virtual void onlinests(bool value)
+        {
+
+        }
+    }
+}

@@ -1,0 +1,13 @@
+<r12>Renew
+
+<r12>Guangxi Library
+<r12>Name:<<Name>>  ID:<<ID>>
+<r12>Operation Date:<<Date>>
+<r12>Successful Operations:<<SuNo>>
+<r12>Failed Operations:<<FaNo>>
+<r12>-------------------------------------------------
+<b12> Title       AccNo       Status      DueDate
+<r10><<TableStructure>>
+<r12>-------------------------------------------------
+<r12>Please return your books before due date.
+<r12>Thank you for using ICS system.

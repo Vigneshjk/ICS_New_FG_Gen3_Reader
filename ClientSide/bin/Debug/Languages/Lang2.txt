@@ -1,0 +1,66 @@
+Screen0-Button-Issue::Issue::Comic Sans MS::48::Black::
+Screen0-Button-Return::Return::Comic Sans MS::48::Black::
+Screen0-Button-Library Accounts::Accounts::Comic Sans MS::48::Black::
+Screen0-Button-Renew::Renew::Comic Sans MS::48::Black::
+Screen0-Button-Help::Help::Comic Sans MS::16::Brown::
+Screen0-Button-Lang2::English::Comic Sans MS::16::Brown::
+Screen0-Button-Lang1::Chinese::Comic Sans MS::16::Brown::
+Screen1-Label-Please place your card::Please place your card::Comic Sans MS::24::Brown::
+Screen1-Label-Please enter your pin::Please Enter Your Pin::Comic Sans MS::24::Brown::
+Screen1-Button-Back::Back::Comic Sans MS::14::Brown::
+Screen2-Heading-CheckOut/In-Please place your books here::Please place your books here::Comic Sans MS::24::Brown::
+Screen2-Heading-Renew-Renew Result::Renew Result::Comic Sans MS::24::Brown::
+Screen2-Button-Back::Back::Comic Sans MS::14::Brown::
+Screen2-Button-Confirm::Confirm::Comic Sans MS::14::Brown::
+Screen2-Label-Scanned::Scanned::Comic Sans MS::24::Brown::
+Screen2-Table Heading1-Sno::S.No::Comic Sans MS::18::Brown::
+Screen2-Table Heading2-BookNo::Item No::Comic Sans MS::18::Brown::
+Screen2-Table Heading3-BookTitle::Title::Comic Sans MS::18::Brown::
+Screen2-Table Heading4-DueDate::DueDate::Comic Sans MS::18::Brown::
+Screen2-Table Heading5-Renew::Renew::Comic Sans MS::18::Brown::
+Screen2-Table Content::::Comic Sans MS::16::Black::
+Screen2-Renew-No books under Patron Accounts::No books under Patron Accounts::Comic Sans MS::20::Black::
+Screen3-Heading-Issue-Book Issue Details::Book Issue Details::Comic Sans MS::24::Brown::
+Screen3-Heading-Return-Book Return Details::Book Return Details::Comic Sans MS::24::Brown::
+Screen3-Heading-Renew-Renew Details::Renew Details::Comic Sans MS::24::Brown::
+Screen3-Heading-Patron Account Details-Patron Account Details::Patron Account Details::Comic Sans MS::24::Brown::
+Screen3-Table Heading-Sno::S.No::Comic Sans MS::18::Brown::
+Screen3-Table Heading-BookNo::Item No::Comic Sans MS::18::Brown::
+Screen3-Table Heading-BookTitle::Title::Comic Sans MS::18::Brown::
+Screen3-Table Heading-DueDate::Due Date::Comic Sans MS::18::Brown::
+Screen3-Table Heading-Fine::OverDue::Comic Sans MS::18::Brown::
+Screen3-Table Heading-Result for Issue/Return/Renew-Result::Result::Comic Sans MS::18::Brown::
+Screen3-Table Heading-Result for Patron Account Details-OverDue::OverDue::Comic Sans MS::18::Brown::
+Screen3-Table Heading-Remarks::Remarks::Comic Sans MS::18::Brown::
+Screen3-Table Heading-Return Student Name Display::Patron::Comic Sans MS::18::Brown::
+Screen3-Table Content::::Comic Sans MS::16::Black::
+Screen3-Table Content-Success Result for Issue/Return/Renew::Success::Comic Sans MS::16::Black::
+Screen3-Table Content-Fail Result for Issue/Return/Renew::Fail::Comic Sans MS::16::Black::
+Screen3-Table Content-No Overdue for PatronAccountDetails/Return Fine::No::Comic Sans MS::16::Black::
+Screen3-Table Content-Overdue for PatronAccountDetails/Return Fine::Yes::Comic Sans MS::16::Black::
+Screen3-Button-Print-Issue/Return/Renew::Print::Comic Sans MS::14::Brown::
+Screen3-Button-Print-PatronAccountDetails::Renew::Comic Sans MS::14::Brown::
+Screen3-Button-Return to HomePage::Exit::Comic Sans MS::14::Brown::
+Screen3-Label-FineAmount to be paid::Fine to be paid - Rs.::Comic Sans MS::20::Red::
+Screen3-Item Error Messgage when book is not issued properly::The Book is not issued properly.Please hand over the book to staff::Comic Sans MS::14::Red::
+Screen3-Item Error Messgage when book is not returned properly::The Book is not returned properly.Please hand over the book to staff::Comic Sans MS::14::Red::
+Screen3-InfoFailedTransaction-Server Not Responding::Server Not Responding::Comic Sans MS::14::Black::
+Screen3-InfoFailedTransaction-Book Overdue::Book Overdue::Comic Sans MS::14::Black::
+Screen3-InfoFailedTransaction-No Books checked for Renew::No Books checked for Renew::Comic Sans MS::14::Black::
+Screen3-InfoAlertMsg::To get the info of failed transaction click on the table::Comic Sans MS::16::Red::
+ScreenPrint-Heading-Please take your receipt::Please take your receipt::Comic Sans MS::24::Brown::
+ScreenPrint-Button-Back::Exit::Comic Sans MS::14::Brown::
+ScreenHelp -Heading- 2CQR::2CQR::Comic Sans MS::20::Red::
+ScreenErr-Heading-Oops !! An Error!!!::Oops !! An Error!!!::Comic Sans MS::20::Black::
+ScreenErr-Button-Go To Home Page::Go To Home Page::Comic Sans MS::14::Black::
+Print-ServerDown::Server temporarily Down. Please keep the receipt till transaction is done::Comic Sans MS::14::Brown::
+Print-Check Out::CheckOut::::::::
+Print-Check In::Check In::::::::
+Print-Renew::Renew::::::::
+Common- Welcome ::Welcome ::::::::
+Common-StudentName::::Comic Sans MS::18::Brown::
+Common-Limit and Items In Account separated by *::Limit*Items In Account::Comic Sans MS::14::Brown::
+Common-TimeLeft::::Comic Sans MS::14::Grey::
+Common-seconds left:: seconds left::Comic Sans MS::14::Grey::
+ErrMsg-Not a valid Patron::Not a valid Patron::Comic Sans MS::16::Black::
+::::::::::3

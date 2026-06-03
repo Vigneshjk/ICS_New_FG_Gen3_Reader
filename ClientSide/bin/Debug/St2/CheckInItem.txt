@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<NCIPMessage>
+    <CheckInItem>
+        <InitiationHeader>
+            <FromSystemId Scheme=""></FromSystemId>
+            <FromAgencyId>
+                <AgencyId Scheme=""></AgencyId>
+            </FromAgencyId>
+            <ToSystemId Scheme=""></ToSystemId>
+            <ToAgencyId>
+                <AgencyId Scheme=""><<BranchCode>></AgencyId>
+            </ToAgencyId>
+        </InitiationHeader>
+
+        <ItemId>
+            <ItemIdentifierValue><<ItemId>></ItemIdentifierValue>
+        </ItemId>
+           <ItemElementType>
+            Bibliographic Description
+</ItemElementType>
+
+    </CheckInItem>
+</NCIPMessage>

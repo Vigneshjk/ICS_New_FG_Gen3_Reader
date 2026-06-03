@@ -1,0 +1,4 @@
+( 04/11/2022 17:58:52 ) - EcoSi1002:-System.Net.Sockets.SocketException (0x80004005): The requested address is not valid in its context 0.0.0.0:0
+   at System.Net.Sockets.Socket.DoConnect(EndPoint endPointSnapshot, SocketAddress socketAddress)
+   at System.Net.Sockets.Socket.Connect(EndPoint remoteEP)
+   at _2CQR.SipL1.ConnectSocket() in D:\Coding\Coding\2CQR ICS\ClientSide\ClientSide\ConnectivityL1\SipL1.cs:line 64

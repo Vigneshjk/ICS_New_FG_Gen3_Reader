@@ -1,0 +1,106 @@
+Config1;Config1;Microsoft Sans Serif;36;Black
+Config2;Config2;Microsoft Sans Serif;36;Black
+Config3;Config3;Microsoft Sans Serif;36;Black
+Config4;Config4;Microsoft Sans Serif;36;Black
+Position;Position;Microsoft Sans Serif;36;Black
+!!!Please restart the software after changing the settings!!!;!!!Please restart the software after changing the settings!!!;Microsoft Sans Serif;16;Black
+ReaderComPort;ReaderComPort;Microsoft Sans Serif;12;Black
+EMComPort;EMComPort;Microsoft Sans Serif;12;Black
+FontAdder;FontAdder;Microsoft Sans Serif;12;Black
+Color-Suc;Color-Suc;Microsoft Sans Serif;12;Black
+Color-Fail;Color-Fail;Microsoft Sans Serif;12;Black
+Color-Suc/Fail Options -Transparent;Transparent;Microsoft Sans Serif;22;Black
+Green;Green;Microsoft Sans Serif;22;Black
+DarkGreen;DarkGreen;Microsoft Sans Serif;22;Black
+DarkSeaGreen;DarkSeaGreen;Microsoft Sans Serif;22;Black
+DarkOliveGreen;DarkOliveGreen;Microsoft Sans Serif;22;Black
+ForestGreen;ForestGreen;Microsoft Sans Serif;22;Black
+LightGreen;LightGreen;Microsoft Sans Serif;22;Black
+GreenYellow;GreenYellow;Microsoft Sans Serif;22;Black
+LawnGreen;LawnGreen;Microsoft Sans Serif;22;Black
+Red;Red;Microsoft Sans Serif;22;Black
+DarkRed;DarkRed;Microsoft Sans Serif;22;Black
+IndianRed;IndianRed;Microsoft Sans Serif;22;Black
+OrangeRed;OrangeRed;Microsoft Sans Serif;22;Black
+MediumVioletRed;MediumVioletRed;Microsoft Sans Serif;22;Black
+PaleVioletRed;PaleVioletRed;Microsoft Sans Serif;22;Black
+Black;Black;Microsoft Sans Serif;22;Black
+White;White;Microsoft Sans Serif;22;Black
+Yellow;Yellow;Microsoft Sans Serif;22;Black
+Orange;Orange;Microsoft Sans Serif;22;Black
+Khaki;Khaki;Microsoft Sans Serif;22;Black
+Blue;Blue;Microsoft Sans Serif;22;Black
+BlueViolet;BlueViolet;Microsoft Sans Serif;22;Black
+Brown;Brown;Microsoft Sans Serif;22;Black
+Gray;Gray;Microsoft Sans Serif;22;Black
+But- Close & Exit;Close and Exit to Windows;Microsoft Sans Serif;12;Black
+But- ServerSettings;Server Settings;Microsoft Sans Serif;12;Black
+But-Advanced;Advanced;Microsoft Sans Serif;12;Black
+* - Please enter the setttings either in English or as Numbers only!;* - Please enter the setttings either in English or as Numbers only!;Microsoft Sans Serif;12;Black
+ImageFormat;ImageFormat;Microsoft Sans Serif;16;Black
+ImageFormat Ð png;png;Microsoft Sans Serif;16;Black
+ImageFormat Ð jpg;jpg;Microsoft Sans Serif;16;Black
+ImageFormat  - gif;gif;Microsoft Sans Serif;16;Black
+VideoFormat;VideoFormat;Microsoft Sans Serif;16;Black
+VidoeFormat Ð wmv;wmv;Microsoft Sans Serif;16;Black
+ButtonShape;ButtonShape;Microsoft Sans Serif;16;Black
+ButtonShape - Default;Default;Microsoft Sans Serif;16;Black
+ButtonShape Ð RoundRectangle;RoundRectangle;Microsoft Sans Serif;16;Black
+TableAlign;TableAlign;Microsoft Sans Serif;16;Black
+TableAlign Ð Default;Default;Microsoft Sans Serif;16;Black
+TableAlign Ð Center;Center;Microsoft Sans Serif;16;Black
+Scan screen ;Scan screen;Microsoft Sans Serif;16;Black
+Scan screen Ð Scan Required;Scan Required;Microsoft Sans Serif;16;Black
+Scan screen Ð Scan Not Required;Scan Not Required;Microsoft Sans Serif;16;Black
+ServerInitial Active Time;Server Initial Active Time;Microsoft Sans Serif;12;Black
+Server Online Time;Server Online Time;Microsoft Sans Serif;12;Black
+Wait on Each page;Wait on Each page;Microsoft Sans Serif;12;Black
+Wait for Server/Client Response;Wait for Server/Client Res;Microsoft Sans Serif;12;Black
+min;min;Microsoft Sans Serif;12;Black
+s;s;Microsoft Sans Serif;12;Black
+MaxItems;Max Items;Microsoft Sans Serif;12;Black
+Current Location;Current Location;Microsoft Sans Serif;12;Black
+Aissue Interval;Aissue Interval;Microsoft Sans Serif;12;Black
+Interval/PC(Rel2);Interval/PC(Rel2);Microsoft Sans Serif;12;Black
+PrintSettings;PrintSettings;Microsoft Sans Serif;12;Black
+PrintSettings Ð Instant Print;Instant Print;Microsoft Sans Serif;16;Black
+PrintSettings Ð Provide Print Option;Provide Print Option;Microsoft Sans Serif;16;Black
+PrintSettings Ð No Print;No Print;Microsoft Sans Serif;16;Black
+PrintButVisibility;Print Button Vis;Microsoft Sans Serif;12;Black
+PrintButVisibility Ð Yes;Yes;Microsoft Sans Serif;16;Black
+PrintButVisibility Ð No;No;Microsoft Sans Serif;16;Black
+Pin Details;Pin Details;Microsoft Sans Serif;12;Black
+Pin Details Ð Pin Required;Yes;Microsoft Sans Serif;16;Black
+Pin Details Ð Pin not Required;No;Microsoft Sans Serif;16;Black
+Back Button Visible;Back Button Visible;Microsoft Sans Serif;12;Black
+Back Button Visible Ð Yes;Yes;Microsoft Sans Serif;16;Black
+Back Button Visible Ð No;No;Microsoft Sans Serif;16;Black
+Fine Display;Fine Display;Microsoft Sans Serif;12;Black
+Fine Display Ð Yes;Yes;Microsoft Sans Serif;16;Black
+Fine Display Ð No;No;Microsoft Sans Serif;16;Black
+Sound;Sound;Microsoft Sans Serif;12;Black
+Sound Ð Yes;Yes;Microsoft Sans Serif;16;Black
+Sound Ð No;No;Microsoft Sans Serif;16;Black
+Renewal;Renewal;Microsoft Sans Serif;12;Black
+Renewal Ð Automatic;Automatic;Microsoft Sans Serif;16;Black
+Renewal Ð Manual;Manual;Microsoft Sans Serif;16;Black
+ID Dp Ret;ID Dp Ret;Microsoft Sans Serif;12;Black
+ID Dp Ret Ð Yes;Yes;Microsoft Sans Serif;16;Black
+ID Dp Ret Ð No;No;Microsoft Sans Serif;16;Black
+EM Mode Details;EM Mode Details;Microsoft Sans Serif;12;Black
+EM Mode Details Ð EM Required;Yes;Microsoft Sans Serif;16;Black
+EM Mode Details Ð EM Not Required;No;Microsoft Sans Serif;16;Black
+EM Mode Details Ð People Counter;People Counter;Microsoft Sans Serif;16;Black
+Sensor EM;Sensor EM;Microsoft Sans Serif;12;Black
+Sensor EM Ð Yes;Yes;Microsoft Sans Serif;16;Black
+Sensor EM Ð No;No;Microsoft Sans Serif;16;Black
+ID TextBox Visibility;ID TextBox Vis;Microsoft Sans Serif;12;Black
+ID TextBox Visibility Ð Yes;Yes;Microsoft Sans Serif;16;Black
+ID TextBox Visibility Ð No;No;Microsoft Sans Serif;16;Black
+Charged Count Visibility;ChargedCntVis;Microsoft Sans Serif;12;Black
+Charged Count Visibility Ð Yes;Yes;Microsoft Sans Serif;16;Black
+Charged Count Visibility Ð No;No;Microsoft Sans Serif;16;Black
+Region Language;Region Language;Microsoft Sans Serif;12;Black
+Region Language;Default;Microsoft Sans Serif;16;Black
+Region Language;Tamil;Microsoft Sans Serif;16;Black
+Card Details To be displayed;;;;

@@ -1,0 +1,1 @@
+Dear <<Name>>, you have returned item(s) <<Book No>> on <<Date>>.

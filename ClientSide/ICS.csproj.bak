@@ -1,0 +1,786 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="12.0" DefaultTargets="Build" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">x86</Platform>
+    <ProductVersion>8.0.30703</ProductVersion>
+    <SchemaVersion>2.0</SchemaVersion>
+    <ProjectGuid>{4F428182-A45D-4DB8-B422-DE82D37AA620}</ProjectGuid>
+    <OutputType>WinExe</OutputType>
+    <AppDesignerFolder>Properties</AppDesignerFolder>
+    <RootNamespace>_2CQR</RootNamespace>
+    <AssemblyName>_2CQR_ICS</AssemblyName>
+    <TargetFrameworkVersion>v4.8</TargetFrameworkVersion>
+    <TargetFrameworkProfile>
+    </TargetFrameworkProfile>
+    <FileAlignment>512</FileAlignment>
+    <IsWebBootstrapper>false</IsWebBootstrapper>
+    <PublishUrl>publish\</PublishUrl>
+    <Install>true</Install>
+    <InstallFrom>Disk</InstallFrom>
+    <UpdateEnabled>false</UpdateEnabled>
+    <UpdateMode>Foreground</UpdateMode>
+    <UpdateInterval>7</UpdateInterval>
+    <UpdateIntervalUnits>Days</UpdateIntervalUnits>
+    <UpdatePeriodically>false</UpdatePeriodically>
+    <UpdateRequired>false</UpdateRequired>
+    <MapFileExtensions>true</MapFileExtensions>
+    <ApplicationRevision>0</ApplicationRevision>
+    <ApplicationVersion>1.0.0.%2a</ApplicationVersion>
+    <UseApplicationTrust>false</UseApplicationTrust>
+    <BootstrapperEnabled>true</BootstrapperEnabled>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|x86' ">
+    <PlatformTarget>x86</PlatformTarget>
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>full</DebugType>
+    <Optimize>false</Optimize>
+    <OutputPath>bin\Debug\</OutputPath>
+    <DefineConstants>DEBUG;TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+    <Prefer32Bit>false</Prefer32Bit>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|x86' ">
+    <PlatformTarget>x86</PlatformTarget>
+    <DebugType>pdbonly</DebugType>
+    <Optimize>true</Optimize>
+    <OutputPath>bin\Release\</OutputPath>
+    <DefineConstants>TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+    <Prefer32Bit>false</Prefer32Bit>
+  </PropertyGroup>
+  <PropertyGroup>
+    <StartupObject />
+  </PropertyGroup>
+  <PropertyGroup>
+    <ApplicationIcon>2CQR.ico</ApplicationIcon>
+  </PropertyGroup>
+  <PropertyGroup>
+    <SignManifests>false</SignManifests>
+  </PropertyGroup>
+  <PropertyGroup>
+    <SignAssembly>false</SignAssembly>
+  </PropertyGroup>
+  <PropertyGroup>
+    <AssemblyOriginatorKeyFile>
+    </AssemblyOriginatorKeyFile>
+  </PropertyGroup>
+  <PropertyGroup>
+    <DelaySign>false</DelaySign>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)' == 'Debug|AnyCPU'">
+    <DebugSymbols>true</DebugSymbols>
+    <OutputPath>bin\Debug\</OutputPath>
+    <DefineConstants>DEBUG;TRACE</DefineConstants>
+    <DebugType>full</DebugType>
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <ErrorReport>prompt</ErrorReport>
+    <CodeAnalysisRuleSet>MinimumRecommendedRules.ruleset</CodeAnalysisRuleSet>
+    <Prefer32Bit>false</Prefer32Bit>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)' == 'Release|AnyCPU'">
+    <OutputPath>bin\Release\</OutputPath>
+    <DefineConstants>TRACE</DefineConstants>
+    <Optimize>true</Optimize>
+    <DebugType>pdbonly</DebugType>
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <ErrorReport>prompt</ErrorReport>
+    <CodeAnalysisRuleSet>MinimumRecommendedRules.ruleset</CodeAnalysisRuleSet>
+    <Prefer32Bit>false</Prefer32Bit>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="2CQRReports">
+      <HintPath>C:\2CQR\ICS\2CQRReports.dll</HintPath>
+    </Reference>
+    <Reference Include="2CQRSl, Version=1.0.0.1, Culture=neutral, processorArchitecture=x86">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>C:\2CQR\ICS_kclworking\2CQRSl.dll</HintPath>
+    </Reference>
+    <Reference Include="AxInterop.AcroPDFLib, Version=1.0.0.0, Culture=neutral, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>bin\Release\AxInterop.AcroPDFLib.dll</HintPath>
+    </Reference>
+    <Reference Include="BouncyCastle.Crypto, Version=1.9.0.0, Culture=neutral, PublicKeyToken=0e99375e54769942, processorArchitecture=MSIL">
+      <HintPath>..\packages\Portable.BouncyCastle.1.9.0\lib\net40\BouncyCastle.Crypto.dll</HintPath>
+    </Reference>
+    <Reference Include="ClosedXML, Version=0.96.0.0, Culture=neutral, PublicKeyToken=fd1eb21b62ae805b, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>bin\Release\ClosedXML.dll</HintPath>
+    </Reference>
+    <Reference Include="DocumentFormat.OpenXml, Version=2.16.0.0, Culture=neutral, PublicKeyToken=8fb06cb64d019a17, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>bin\Release\DocumentFormat.OpenXml.dll</HintPath>
+    </Reference>
+    <Reference Include="ExcelNumberFormat, Version=1.1.0.0, Culture=neutral, PublicKeyToken=23c6f5d73be07eca, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>bin\Release\ExcelNumberFormat.dll</HintPath>
+    </Reference>
+    <Reference Include="fedm-cs-net48, Version=6.11.0.0, Culture=neutral, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>bin\Debug\fedm-cs-net48.dll</HintPath>
+    </Reference>
+    <Reference Include="getepay-sdk, Version=1.0.0.0, Culture=neutral, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>C:\2CQR\ICS\getepay-sdk.dll</HintPath>
+    </Reference>
+    <Reference Include="Google.Protobuf, Version=3.21.9.0, Culture=neutral, PublicKeyToken=a7d26565bac4d604, processorArchitecture=MSIL">
+      <HintPath>..\packages\Google.Protobuf.3.21.9\lib\net45\Google.Protobuf.dll</HintPath>
+    </Reference>
+    <Reference Include="Interop.Zigzagee.HFReader, Version=1.0.0.8, Culture=neutral, processorArchitecture=x86">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>bin\Release\Interop.Zigzagee.HFReader.dll</HintPath>
+    </Reference>
+    <Reference Include="Interop.zkemkeeper, Version=1.0.0.0, Culture=neutral, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <EmbedInteropTypes>True</EmbedInteropTypes>
+      <HintPath>bin\Release\Interop.zkemkeeper.dll</HintPath>
+    </Reference>
+    <Reference Include="itextsharp, Version=5.5.13.3, Culture=neutral, PublicKeyToken=8354ae6d2174ddca, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>bin\Release\itextsharp.dll</HintPath>
+    </Reference>
+    <Reference Include="Microsoft.VisualBasic" />
+    <Reference Include="Microsoft.Web.WebView2.Core, Version=1.0.1988.0, Culture=neutral, PublicKeyToken=2a8ab48044d2601e, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>bin\Release\Microsoft.Web.WebView2.Core.dll</HintPath>
+    </Reference>
+    <Reference Include="Microsoft.Web.WebView2.WinForms, Version=1.0.1988.0, Culture=neutral, PublicKeyToken=2a8ab48044d2601e, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>bin\Release\Microsoft.Web.WebView2.WinForms.dll</HintPath>
+    </Reference>
+    <Reference Include="Microsoft.Web.WebView2.Wpf, Version=1.0.1988.0, Culture=neutral, PublicKeyToken=2a8ab48044d2601e, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>bin\Release\Microsoft.Web.WebView2.Wpf.dll</HintPath>
+    </Reference>
+    <Reference Include="MySql.Data, Version=8.0.32.0, Culture=neutral, PublicKeyToken=c5687fc88969c44d, processorArchitecture=MSIL">
+      <HintPath>..\packages\MySql.Data.8.0.32.1\lib\net452\MySql.Data.dll</HintPath>
+    </Reference>
+    <Reference Include="Newtonsoft.Json, Version=6.0.0.0, Culture=neutral, PublicKeyToken=30ad4fe6b2a6aeed, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>C:\2CQR\ICS\Newtonsoft.Json.dll</HintPath>
+    </Reference>
+    <Reference Include="OBIDISC4NET, Version=4.9.0.0, Culture=neutral, PublicKeyToken=900ed37a7058e4f2, processorArchitecture=x86">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>C:\2CQR\ICS\OBIDISC4NET.dll</HintPath>
+    </Reference>
+    <Reference Include="OBIDISC4NETnative, Version=0.0.0.0, Culture=neutral, PublicKeyToken=900ed37a7058e4f2, processorArchitecture=x86">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>C:\2CQR\ICS\OBIDISC4NETnative.dll</HintPath>
+    </Reference>
+    <Reference Include="Suprema.UFDatabase, Version=3.5.0.0, Culture=neutral">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>bin\Release\Suprema.UFDatabase.dll</HintPath>
+    </Reference>
+    <Reference Include="Suprema.UFMatcher, Version=3.7.0.1884, Culture=neutral, PublicKeyToken=48f19decc3fc5c20, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>bin\Debug\Suprema.UFMatcher.dll</HintPath>
+    </Reference>
+    <Reference Include="Suprema.UFScanner, Version=3.7.0.1884, Culture=neutral, PublicKeyToken=48f19decc3fc5c20, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>bin\Debug\Suprema.UFScanner.dll</HintPath>
+    </Reference>
+    <Reference Include="System" />
+    <Reference Include="System.Buffers, Version=4.0.3.0, Culture=neutral, PublicKeyToken=cc7b13ffcd2ddd51, processorArchitecture=MSIL">
+      <HintPath>..\packages\System.Buffers.4.5.1\lib\netstandard1.1\System.Buffers.dll</HintPath>
+    </Reference>
+    <Reference Include="System.ComponentModel" />
+    <Reference Include="System.ComponentModel.Composition" />
+    <Reference Include="System.ComponentModel.Composition.registration" />
+    <Reference Include="System.ComponentModel.DataAnnotations" />
+    <Reference Include="System.configuration" />
+    <Reference Include="System.Configuration.Install" />
+    <Reference Include="System.Core" />
+    <Reference Include="System.Deployment" />
+    <Reference Include="System.Drawing" />
+    <Reference Include="System.Drawing.Design" />
+    <Reference Include="System.Management" />
+    <Reference Include="System.Memory, Version=4.0.1.1, Culture=neutral, PublicKeyToken=cc7b13ffcd2ddd51, processorArchitecture=MSIL">
+      <HintPath>..\packages\System.Memory.4.5.4\lib\netstandard1.1\System.Memory.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Net.Http" />
+    <Reference Include="System.Printing" />
+    <Reference Include="System.Runtime.CompilerServices.Unsafe, Version=5.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a, processorArchitecture=MSIL">
+      <HintPath>..\packages\System.Runtime.CompilerServices.Unsafe.5.0.0\lib\net45\System.Runtime.CompilerServices.Unsafe.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Transactions" />
+    <Reference Include="System.ValueTuple, Version=4.0.3.0, Culture=neutral, PublicKeyToken=cc7b13ffcd2ddd51, processorArchitecture=MSIL">
+      <HintPath>..\packages\System.ValueTuple.4.5.0\lib\netstandard1.0\System.ValueTuple.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Windows.Forms" />
+    <Reference Include="System.Xml.Linq" />
+    <Reference Include="System.Data.DataSetExtensions" />
+    <Reference Include="Microsoft.CSharp" />
+    <Reference Include="System.Data" />
+    <Reference Include="System.Xml" />
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="2CQR.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="2CQR.Designer.cs">
+      <DependentUpon>2CQR.cs</DependentUpon>
+    </Compile>
+    <Compile Include="cardWrite\CaWrAccess.cs" />
+    <Compile Include="cardWrite\CaWrAnna.cs" />
+    <Compile Include="cardWrite\CaWrBemina.cs" />
+    <Compile Include="cardWrite\CaWrChar.cs" />
+    <Compile Include="cardWrite\CaWrDefault.cs" />
+    <Compile Include="cardWrite\CaWrVITC.cs" />
+    <Compile Include="cardWrite\InterCardWrite.cs" />
+    <Compile Include="cardWrite\Loyola.cs" />
+    <Compile Include="ConnectivityL1\BNMITL1.cs" />
+    <Compile Include="ConnectivityL1\BookEligible\BookChecker.cs" />
+    <Compile Include="ConnectivityL1\BookEligible\DemoBookChecker.cs" />
+    <Compile Include="ConnectivityL1\BookEligible\InterBookChecker.cs" />
+    <Compile Include="ConnectivityL1\DemoSql.cs" />
+    <Compile Include="ConnectivityL1\egranwebL1.cs" />
+    <Compile Include="ConnectivityL1\JSSLibSoftL1.cs" />
+    <Compile Include="ConnectivityL1\LawCollegeL1.cs" />
+    <Compile Include="ConnectivityL1\LNCT1.cs" />
+    <Compile Include="ConnectivityL1\NCIPL1.cs" />
+    <Compile Include="ConnectivityL1\NCIPL1Ion.cs" />
+    <Compile Include="ConnectivityL1\NCIPSt2L1 .cs" />
+    <Compile Include="ConnectivityL1\NCIP_TCP1.cs" />
+    <Compile Include="ConnectivityL1\ODBCL1.cs" />
+    <Compile Include="ConnectivityL1\OrientalL1.cs" />
+    <Compile Include="ConnectivityL1\OSqlL1.cs" />
+    <Compile Include="ConnectivityL1\PatnaL1.cs" />
+    <Compile Include="ConnectivityL1\SipVariants\Beichuang.cs" />
+    <Compile Include="ConnectivityL1\SipVariants\InterSIPVariants.cs" />
+    <Compile Include="ConnectivityL1\SipVariants\SIPAutoLib.cs" />
+    <Compile Include="ConnectivityL1\SipVariants\SIPKoha.cs" />
+    <Compile Include="ConnectivityL1\SipVariants\SIPMain.cs" />
+    <Compile Include="ConnectivityL1\SipVariants\SipNewGen.cs" />
+    <Compile Include="ConnectivityL1\SipVariants\SIPvChina.cs" />
+    <Compile Include="ConnectivityL1\SqlL1.cs" />
+    <Compile Include="ConnectivityL2\BNMIT.cs" />
+    <Compile Include="ConnectivityL2\Connectivity.cs" />
+    <Compile Include="ConnectivityL2\Demo.cs" />
+    <Compile Include="ConnectivityL2\DolSql.cs" />
+    <Compile Include="ConnectivityL2\eGrantalaya.cs" />
+    <Compile Include="ConnectivityL2\egranweb.cs" />
+    <Compile Include="ConnectivityL2\JSSLibSoft.cs" />
+    <Compile Include="ConnectivityL2\KohaAPI.cs" />
+    <Compile Include="ConnectivityL2\LawCollege.cs" />
+    <Compile Include="ConnectivityL2\LibSoftSql.cs" />
+    <Compile Include="ConnectivityL2\DolSql1.cs" />
+    <Compile Include="ConnectivityL2\Excel.cs" />
+    <Compile Include="ConnectivityL2\InterConnectivity.cs" />
+    <Compile Include="ConnectivityL2\LNCT.cs" />
+    <Compile Include="ConnectivityL2\NCIP.cs" />
+    <Compile Include="ConnectivityL2\NCIPBelgaum.cs" />
+    <Compile Include="ConnectivityL2\NCIPInfo.cs" />
+    <Compile Include="ConnectivityL2\NCIPIon.cs" />
+    <Compile Include="ConnectivityL2\NCIP_TCP.cs" />
+    <Compile Include="ConnectivityL2\Nirmals.cs" />
+    <Compile Include="ConnectivityL2\Oriental.cs" />
+    <Compile Include="ConnectivityL2\Patna.cs" />
+    <Compile Include="ConnectivityL2\Sip.cs" />
+    <Compile Include="ConnectivityL2\BITSql.cs" />
+    <Compile Include="ConnectivityL2\SipHs.cs" />
+    <Compile Include="ConnectivityL2\PalPap.cs" />
+    <Compile Include="ConnectivityL2\SRMCv2.cs" />
+    <Compile Include="ConnectivityL2\VMHomeo.cs" />
+    <Compile Include="DataModel\AutoLib.cs" />
+    <Compile Include="DataModel\CDanish.cs" />
+    <Compile Include="DataModel\D_UHF_Cippet.cs" />
+    <Compile Include="DataModel\EN1Jamia.cs" />
+    <Compile Include="DataModel\En2ACL.cs" />
+    <Compile Include="DataModel\En3CSL.cs" />
+    <Compile Include="DataModel\En3CSLIMU.cs" />
+    <Compile Include="DataModel\Danish.cs" />
+    <Compile Include="DataModel\DataModelL1.cs" />
+    <Compile Include="DataModel\DDanish.cs" />
+    <Compile Include="DataModel\D_UHF.cs" />
+    <Compile Include="DataModel\En1.cs" />
+    <Compile Include="DataModel\En2ALU.cs" />
+    <Compile Include="DataModel\En2.cs" />
+    <Compile Include="DataModel\En2CUTN.cs" />
+    <Compile Include="DataModel\En3.cs" />
+    <Compile Include="DataModel\En3Lbsnaa.cs" />
+    <Compile Include="DataModel\InterDataModel.cs" />
+    <Compile Include="DataModel\ISO28560.cs" />
+    <Compile Include="DataModel\OMAN.cs" />
+    <Compile Include="DataModel\Serc.cs" />
+    <Compile Include="DataModel\SRM.cs" />
+    <Compile Include="DataModel\SRMG.cs" />
+    <Compile Include="DataModel\Theresa.cs" />
+    <Compile Include="DataModel\_2APL.cs" />
+    <Compile Include="DataModel\_2APL_e.cs" />
+    <Compile Include="dcio\AppSetting.cs" />
+    <Compile Include="dcio\BCheckbox.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="dcio\DC.cs" />
+    <Compile Include="dcio\DESLoadStore.cs" />
+    <Compile Include="dcio\dpHelper.cs" />
+    <Compile Include="dcio\HashClass.cs" />
+    <Compile Include="dcio\HotKey.cs" />
+    <Compile Include="dcio\Languages\Bengali.cs" />
+    <Compile Include="dcio\Languages\DKoha.cs" />
+    <Compile Include="dcio\Languages\DLang.cs" />
+    <Compile Include="dcio\Languages\Hindi.cs" />
+    <Compile Include="dcio\Languages\InterLang.cs" />
+    <Compile Include="dcio\Languages\Kannada.cs" />
+    <Compile Include="dcio\Languages\Tamil.cs" />
+    <Compile Include="dcio\Languages\UOKLang.cs" />
+    <Compile Include="dcio\Printer.cs" />
+    <Compile Include="dcio\SelectFunc.cs" />
+    <Compile Include="dcio\LogReport.cs" />
+    <Compile Include="dcio\Sound\InterSound.cs" />
+    <Compile Include="dcio\Sound\NoSound.cs" />
+    <Compile Include="dcio\Sound\Sound.cs" />
+    <Compile Include="dcio\TaskBar.cs" />
+    <Compile Include="dcio\TransDataGridView.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="dcio\Util.cs" />
+    <Compile Include="dcio\ViewPDF\ViewPDF.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="dcio\ViewPDF\ViewPDF.designer.cs">
+      <DependentUpon>ViewPDF.cs</DependentUpon>
+    </Compile>
+    <Compile Include="EM\DemoEM.cs" />
+    <Compile Include="EM\EMHelper.cs" />
+    <Compile Include="EM\FormPeopleCounter.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="EM\FormPeopleCounter.Designer.cs">
+      <DependentUpon>FormPeopleCounter.cs</DependentUpon>
+    </Compile>
+    <Compile Include="EM\FormEM.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="EM\FormEM.Designer.cs">
+      <DependentUpon>FormEM.cs</DependentUpon>
+    </Compile>
+    <Compile Include="EM\InterEM.cs" />
+    <Compile Include="FormBiometricLogin.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="FormBiometricLogin.Designer.cs">
+      <DependentUpon>FormBiometricLogin.cs</DependentUpon>
+    </Compile>
+    <Compile Include="FormCardLogin.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="FormCardLogin.Designer.cs">
+      <DependentUpon>FormCardLogin.cs</DependentUpon>
+    </Compile>
+    <Compile Include="FormMainPR.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="FormMainPR.Designer.cs">
+      <DependentUpon>FormMainPR.cs</DependentUpon>
+    </Compile>
+    <Compile Include="FormManualDueDate.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="FormManualDueDate.Designer.cs">
+      <DependentUpon>FormManualDueDate.cs</DependentUpon>
+    </Compile>
+    <Compile Include="FormPolicy.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="FormPolicy.designer.cs">
+      <DependentUpon>FormPolicy.cs</DependentUpon>
+    </Compile>
+    <Compile Include="inputMethod\BioMetric_Login.cs" />
+    <Compile Include="inputMethod\CardReaderLogin.cs" />
+    <Compile Include="Payment Gateway\ACLFineQRCode.cs" />
+    <Compile Include="Payment Gateway\DemoFineQRCode.cs" />
+    <Compile Include="Payment Gateway\InterFineQRCode.cs" />
+    <Compile Include="FormCatalog.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="FormCatalog.designer.cs">
+      <DependentUpon>FormCatalog.cs</DependentUpon>
+    </Compile>
+    <Compile Include="FormLoad.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="FormLoad.Designer.cs">
+      <DependentUpon>FormLoad.cs</DependentUpon>
+    </Compile>
+    <Compile Include="FormLogin.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="FormLogin.designer.cs">
+      <DependentUpon>FormLogin.cs</DependentUpon>
+    </Compile>
+    <Compile Include="FormMainSes.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="FormMainSes.Designer.cs">
+      <DependentUpon>FormMainSes.cs</DependentUpon>
+    </Compile>
+    <Compile Include="FormMainR.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="FormMainR.Designer.cs">
+      <DependentUpon>FormMainR.cs</DependentUpon>
+    </Compile>
+    <Compile Include="FormTagging.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="FormTagging.Designer.cs">
+      <DependentUpon>FormTagging.cs</DependentUpon>
+    </Compile>
+    <Compile Include="FormMainB.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="FormMainB.Designer.cs">
+      <DependentUpon>FormMainB.cs</DependentUpon>
+    </Compile>
+    <Compile Include="FormMainA3.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="FormMainA3.Designer.cs">
+      <DependentUpon>FormMainA3.cs</DependentUpon>
+    </Compile>
+    <Compile Include="FormMainA1.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="FormMainA1.Designer.cs">
+      <DependentUpon>FormMainA1.cs</DependentUpon>
+    </Compile>
+    <Compile Include="FormMain2.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="FormMain2.Designer.cs">
+      <DependentUpon>FormMain2.cs</DependentUpon>
+    </Compile>
+    <Compile Include="FormMainL.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="FormMainL.designer.cs">
+      <DependentUpon>FormMainL.cs</DependentUpon>
+    </Compile>
+    <Compile Include="FormPopUp.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="FormPopUp.Designer.cs">
+      <DependentUpon>FormPopUp.cs</DependentUpon>
+    </Compile>
+    <Compile Include="FormPrint.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="FormPrint.Designer.cs">
+      <DependentUpon>FormPrint.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Helper\CreateControls.cs" />
+    <Compile Include="InnerConnectivity\MySqlInCon.cs" />
+    <Compile Include="inputMethod\BioConnectivity\BioDemo.cs" />
+    <Compile Include="inputMethod\BioConnectivity\InterBioConnectivity.cs" />
+    <Compile Include="inputMethod\BioConnectivity\KOHA.cs" />
+    <Compile Include="inputMethod\BioMetric.cs" />
+    <Compile Include="inputMethod\BioMetric_e.cs" />
+    <Compile Include="inputMethod\DLLProjectx86.cs" />
+    <Compile Include="inputMethod\UH001v2.cs" />
+    <Compile Include="inputMethod\UIDReader.cs" />
+    <Compile Include="inputMethod\CardReader1.cs" />
+    <Compile Include="inputMethod\CardReaderMT.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="inputMethod\CardReaderMT.Designer.cs" />
+    <Compile Include="inputMethod\cardType\DefaultCard.cs" />
+    <Compile Include="inputMethod\cardType\DesFire.cs" />
+    <Compile Include="inputMethod\cardType\InterCardType.cs" />
+    <Compile Include="inputMethod\DLLProject.cs" />
+    <Compile Include="inputMethod\HID.cs" />
+    <Compile Include="inputMethod\HIDConstants.cs" />
+    <Compile Include="inputMethod\InterInputMethod.cs" />
+    <Compile Include="inputMethod\KeyBoardInput.cs" />
+    <Compile Include="dcio\Crc.cs" />
+    <Compile Include="dcio\DES.cs" />
+    <Compile Include="FormBioEnroll.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="FormBioEnroll.Designer.cs">
+      <DependentUpon>FormBioEnroll.cs</DependentUpon>
+    </Compile>
+    <Compile Include="FormConfig2.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="FormConfig2.designer.cs">
+      <DependentUpon>FormConfig2.cs</DependentUpon>
+    </Compile>
+    <Compile Include="FormConfig1.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="FormConfig1.Designer.cs">
+      <DependentUpon>FormConfig1.cs</DependentUpon>
+    </Compile>
+    <Compile Include="FormConfig3.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="FormConfig3.Designer.cs">
+      <DependentUpon>FormConfig3.cs</DependentUpon>
+    </Compile>
+    <Compile Include="FormErr.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="FormErr.Designer.cs">
+      <DependentUpon>FormErr.cs</DependentUpon>
+    </Compile>
+    <Compile Include="FormHelp.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="FormHelp.Designer.cs">
+      <DependentUpon>FormHelp.cs</DependentUpon>
+    </Compile>
+    <Compile Include="FormMain0.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="FormMain0.Designer.cs">
+      <DependentUpon>FormMain0.cs</DependentUpon>
+    </Compile>
+    <Compile Include="FormMain1.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="FormMain1.Designer.cs">
+      <DependentUpon>FormMain1.cs</DependentUpon>
+    </Compile>
+    <Compile Include="FormMain3.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="FormMain3.Designer.cs">
+      <DependentUpon>FormMain3.cs</DependentUpon>
+    </Compile>
+    <Compile Include="FormPassword.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="FormPassword.Designer.cs">
+      <DependentUpon>FormPassword.cs</DependentUpon>
+    </Compile>
+    <Compile Include="inputMethod\UH001.cs" />
+    <Compile Include="Layout\Layout1.cs" />
+    <Compile Include="Layout\RoundButton.cs" />
+    <Compile Include="logMethod\CombinedLogCALDB.cs" />
+    <Compile Include="logMethod\DBLog.cs" />
+    <Compile Include="logMethod\InterLogMethod.cs" />
+    <Compile Include="logMethod\Nolog.cs" />
+    <Compile Include="logMethod\WebLog.cs" />
+    <Compile Include="Print\OutOfPaper.cs" />
+    <Compile Include="reader\AIssueReader.cs" />
+    <Compile Include="inputMethod\TagReader.cs" />
+    <Compile Include="reader\FGGen3.cs" />
+    <Compile Include="reader\FgReader_UID.cs" />
+    <Compile Include="reader\H003.cs" />
+    <Compile Include="reader\KeyBoardReader.cs" />
+    <Compile Include="reader\rfidlib_aip_iso15693.cs" />
+    <Compile Include="reader\rfidlib_def.cs" />
+    <Compile Include="reader\rfidlib_reader.cs" />
+    <Compile Include="reader\UHFFgEC.cs" />
+    <Compile Include="reader\UHFFgReader.cs" />
+    <Compile Include="reader\ZgReader.cs" />
+    <Compile Include="reader\GetReaderDetail.cs" />
+    <Compile Include="dcio\PrintL1.cs" />
+    <Compile Include="dcio\HexOperations.cs" />
+    <Compile Include="Print\DemoPrint.cs" />
+    <Compile Include="Print\InstantPrint.cs" />
+    <Compile Include="Print\InterPrint.cs" />
+    <Compile Include="Print\NoPrint.cs" />
+    <Compile Include="Print\OptionPrint.cs" />
+    <Compile Include="Program.cs" />
+    <Compile Include="Properties\AssemblyInfo.cs" />
+    <Compile Include="Properties\Resources.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>Resources.resx</DependentUpon>
+    </Compile>
+    <Compile Include="reader\DemoReader.cs" />
+    <Compile Include="reader\FgReader.cs" />
+    <Compile Include="reader\InterReader.cs" />
+    <Compile Include="reader\ReaderL1.cs" />
+    <Compile Include="security\AfiEas.cs" />
+    <Compile Include="security\AfiNalsar.cs" />
+    <Compile Include="security\afireas.cs" />
+    <Compile Include="security\Default.cs" />
+    <Compile Include="security\DsfidAfi.cs" />
+    <Compile Include="security\Eas.cs" />
+    <Compile Include="security\InterSecurity.cs" />
+    <Compile Include="security\reas.cs" />
+    <Compile Include="ConnectivityL1\SipL1.cs" />
+    <Compile Include="ConnectivityL1\MySqlL1.cs" />
+    <Compile Include="sms\bitSms.cs" />
+    <Compile Include="sms\demoSms.cs" />
+    <Compile Include="sms\InterSMS.cs" />
+    <Compile Include="sms\_2CQRSms.cs" />
+  </ItemGroup>
+  <ItemGroup>
+    <EmbeddedResource Include="2CQR.resx">
+      <DependentUpon>2CQR.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="dcio\ViewPDF\ViewPDF.resx">
+      <DependentUpon>ViewPDF.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="EM\FormPeopleCounter.resx">
+      <DependentUpon>FormPeopleCounter.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="EM\FormEM.resx">
+      <DependentUpon>FormEM.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FormBioEnroll.resx">
+      <DependentUpon>FormBioEnroll.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FormBiometricLogin.resx">
+      <DependentUpon>FormBiometricLogin.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FormCardLogin.resx">
+      <DependentUpon>FormCardLogin.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FormCatalog.resx">
+      <DependentUpon>FormCatalog.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FormConfig2.resx">
+      <DependentUpon>FormConfig2.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FormConfig1.resx">
+      <DependentUpon>FormConfig1.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FormConfig3.resx">
+      <DependentUpon>FormConfig3.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FormErr.resx">
+      <DependentUpon>FormErr.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FormHelp.resx">
+      <DependentUpon>FormHelp.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FormLoad.resx">
+      <DependentUpon>FormLoad.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FormLogin.resx">
+      <DependentUpon>FormLogin.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FormMain0.resx">
+      <DependentUpon>FormMain0.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FormMainPR.resx">
+      <DependentUpon>FormMainPR.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FormMainSes.resx">
+      <DependentUpon>FormMainSes.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FormMainR.resx">
+      <DependentUpon>FormMainR.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FormManualDueDate.resx">
+      <DependentUpon>FormManualDueDate.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FormPolicy.resx">
+      <DependentUpon>FormPolicy.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FormTagging.resx">
+      <DependentUpon>FormTagging.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FormMainB.resx">
+      <DependentUpon>FormMainB.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FormMainA3.resx">
+      <DependentUpon>FormMainA3.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FormMainA1.resx">
+      <DependentUpon>FormMainA1.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FormMain1.resx">
+      <DependentUpon>FormMain1.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FormMain2.resx">
+      <DependentUpon>FormMain2.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FormMain3.resx">
+      <DependentUpon>FormMain3.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FormMainL.resx">
+      <DependentUpon>FormMainL.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FormPassword.resx">
+      <DependentUpon>FormPassword.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FormPopUp.resx">
+      <DependentUpon>FormPopUp.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FormPrint.resx">
+      <DependentUpon>FormPrint.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="inputMethod\CardReaderMT.resx" />
+    <EmbeddedResource Include="Layout\Layout1.resx">
+      <DependentUpon>Layout1.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Properties\Resources.resx">
+      <Generator>PublicResXFileCodeGenerator</Generator>
+      <LastGenOutput>Resources.Designer.cs</LastGenOutput>
+    </EmbeddedResource>
+  </ItemGroup>
+  <ItemGroup>
+    <Content Include="2CQR.ico" />
+    <Content Include="image\2cqr_icon-01.ico" />
+  </ItemGroup>
+  <ItemGroup>
+    <BootstrapperPackage Include=".NETFramework,Version=v4.0,Profile=Client">
+      <Visible>False</Visible>
+      <ProductName>Microsoft .NET Framework 4 Client Profile %28x86 and x64%29</ProductName>
+      <Install>true</Install>
+    </BootstrapperPackage>
+    <BootstrapperPackage Include="Microsoft.Net.Client.3.5">
+      <Visible>False</Visible>
+      <ProductName>.NET Framework 3.5 SP1 Client Profile</ProductName>
+      <Install>false</Install>
+    </BootstrapperPackage>
+    <BootstrapperPackage Include="Microsoft.Net.Framework.3.5.SP1">
+      <Visible>False</Visible>
+      <ProductName>.NET Framework 3.5 SP1</ProductName>
+      <Install>false</Install>
+    </BootstrapperPackage>
+    <BootstrapperPackage Include="Microsoft.Sql.Server.Express.10.0">
+      <Visible>False</Visible>
+      <ProductName>SQL Server 2008 Express</ProductName>
+      <Install>true</Install>
+    </BootstrapperPackage>
+    <BootstrapperPackage Include="Microsoft.Windows.Installer.3.1">
+      <Visible>False</Visible>
+      <ProductName>Windows Installer 3.1</ProductName>
+      <Install>true</Install>
+    </BootstrapperPackage>
+    <BootstrapperPackage Include="Microsoft.Windows.Installer.4.5">
+      <Visible>False</Visible>
+      <ProductName>Windows Installer 4.5</ProductName>
+      <Install>true</Install>
+    </BootstrapperPackage>
+  </ItemGroup>
+  <ItemGroup>
+    <COMReference Include="AxWMPLib">
+      <Guid>{6BF52A50-394A-11D3-B153-00C04F79FAA6}</Guid>
+      <VersionMajor>1</VersionMajor>
+      <VersionMinor>0</VersionMinor>
+      <Lcid>0</Lcid>
+      <WrapperTool>aximp</WrapperTool>
+      <Isolated>False</Isolated>
+    </COMReference>
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="app.config" />
+    <None Include="packages.config" />
+  </ItemGroup>
+  <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
+  <!-- To modify your build process, add your task inside one of the targets below and uncomment it. 
+       Other similar extension points exist, see Microsoft.Common.targets.
+  <Target Name="BeforeBuild">
+  </Target>
+  <Target Name="AfterBuild">
+  </Target>
+  -->
+</Project>

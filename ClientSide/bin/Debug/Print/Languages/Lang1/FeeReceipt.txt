@@ -1,0 +1,11 @@
+<b12>Fee Receipt
+
+<r12> Received with thanks from
+<r12><<Name>>
+<r12>ID:<<ID>>
+<r14>Amount:Rs.<<Fee>>
+<r12>OutstandingDues:Rs.<<Outdue>>
+<r12>Date:<<Date>>
+
+<r12> Thank you!
+

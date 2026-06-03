@@ -1,0 +1,11 @@
+<b12>Payment Receipt
+
+<r12>Date:<<Date>>
+<r12><<Name>>(<<ID>>)
+<r14>TotalAmount:Rs.<<Fee>>
+<r12>FinePaid:Rs.<<FinePaid>>
+<r12>OutstandingDues:Rs.<<Outdue>>
+<r12>AmountCollectedBy:<<SystemName>>
+
+<r12> Thank you!
+

@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<NCIPMessage>
+    <CheckOutItem>
+        <InitiationHeader>
+            <FromSystemId Scheme=""></FromSystemId>
+            <FromAgencyId>
+                <AgencyId Scheme=""></AgencyId>
+            </FromAgencyId>
+            <ToSystemId Scheme=""></ToSystemId>
+            <ToAgencyId>
+                <AgencyId Scheme=""></AgencyId>
+            </ToAgencyId>
+        </InitiationHeader>
+        <UserId>
+            <AgencyId Scheme=""><<BranchCode>></AgencyId>
+            <UserIdentifierValue><<PatronId>></UserIdentifierValue>
+        </UserId>
+        <ItemId>
+             <ItemIdentifierValue><<ItemId>></ItemIdentifierValue>
+        </ItemId>
+    </CheckOutItem>
+</NCIPMessage>
+

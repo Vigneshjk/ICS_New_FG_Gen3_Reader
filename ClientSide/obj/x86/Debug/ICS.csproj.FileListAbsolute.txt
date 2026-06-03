@@ -1,0 +1,699 @@
+D:\Coding\Coding\2CQR ICS\ClientSide\ClientSide\bin\Debug\_2CQR_ICS.exe.config
+D:\Coding\Coding\2CQR ICS\ClientSide\ClientSide\bin\Debug\_2CQR_ICS.exe
+D:\Coding\Coding\2CQR ICS\ClientSide\ClientSide\bin\Debug\_2CQR_ICS.pdb
+D:\Coding\Coding\2CQR ICS\ClientSide\ClientSide\bin\Debug\2CQRSl.dll
+D:\Coding\Coding\2CQR ICS\ClientSide\ClientSide\bin\Debug\AxInterop.AcroPDFLib.dll
+D:\Coding\Coding\2CQR ICS\ClientSide\ClientSide\bin\Debug\BouncyCastle.Crypto.dll
+D:\Coding\Coding\2CQR ICS\ClientSide\ClientSide\bin\Debug\ClosedXML.dll
+D:\Coding\Coding\2CQR ICS\ClientSide\ClientSide\bin\Debug\DocumentFormat.OpenXml.dll
+D:\Coding\Coding\2CQR ICS\ClientSide\ClientSide\bin\Debug\ExcelFormat.dll
+D:\Coding\Coding\2CQR ICS\ClientSide\ClientSide\bin\Debug\ExcelNumberFormat.dll
+D:\Coding\Coding\2CQR ICS\ClientSide\ClientSide\bin\Debug\Interop.Zigzagee.HFReader.dll
+D:\Coding\Coding\2CQR ICS\ClientSide\ClientSide\bin\Debug\itextsharp.dll
+D:\Coding\Coding\2CQR ICS\ClientSide\ClientSide\bin\Debug\Microsoft.Web.WebView2.Core.dll
+D:\Coding\Coding\2CQR ICS\ClientSide\ClientSide\bin\Debug\Microsoft.Web.WebView2.WinForms.dll
+D:\Coding\Coding\2CQR ICS\ClientSide\ClientSide\bin\Debug\Microsoft.Web.WebView2.Wpf.dll
+D:\Coding\Coding\2CQR ICS\ClientSide\ClientSide\bin\Debug\MySql.Data.dll
+D:\Coding\Coding\2CQR ICS\ClientSide\ClientSide\bin\Debug\Newtonsoft.Json.dll
+D:\Coding\Coding\2CQR ICS\ClientSide\ClientSide\bin\Debug\OBIDISC4NET.dll
+D:\Coding\Coding\2CQR ICS\ClientSide\ClientSide\bin\Debug\OBIDISC4NETnative.dll
+D:\Coding\Coding\2CQR ICS\ClientSide\ClientSide\bin\Debug\pdfformat.dll
+D:\Coding\Coding\2CQR ICS\ClientSide\ClientSide\bin\Debug\Suprema.UFDatabase.dll
+D:\Coding\Coding\2CQR ICS\ClientSide\ClientSide\bin\Debug\Ubiety.Dns.Core.dll
+D:\Coding\Coding\2CQR ICS\ClientSide\ClientSide\bin\Debug\Interop.WMPLib.dll
+D:\Coding\Coding\2CQR ICS\ClientSide\ClientSide\bin\Debug\AxInterop.WMPLib.dll
+D:\Coding\Coding\2CQR ICS\ClientSide\ClientSide\obj\x86\Debug\Interop.WMPLib.dll
+D:\Coding\Coding\2CQR ICS\ClientSide\ClientSide\obj\x86\Debug\AxInterop.WMPLib.dll
+D:\Coding\Coding\2CQR ICS\ClientSide\ClientSide\obj\x86\Debug\ICS.csproj.ResolveComReference.cache
+D:\Coding\Coding\2CQR ICS\ClientSide\ClientSide\obj\x86\Debug\_2CQR._2CQR.resources
+D:\Coding\Coding\2CQR ICS\ClientSide\ClientSide\obj\x86\Debug\Report.ViewPDF.resources
+D:\Coding\Coding\2CQR ICS\ClientSide\ClientSide\obj\x86\Debug\_2CQR.FormPeopleCounter.resources
+D:\Coding\Coding\2CQR ICS\ClientSide\ClientSide\obj\x86\Debug\_2CQR.FormEM.resources
+D:\Coding\Coding\2CQR ICS\ClientSide\ClientSide\obj\x86\Debug\_2CQR.FormBioEnroll.resources
+D:\Coding\Coding\2CQR ICS\ClientSide\ClientSide\obj\x86\Debug\_2CQR.FormCatalog.resources
+D:\Coding\Coding\2CQR ICS\ClientSide\ClientSide\obj\x86\Debug\_2CQR.FormConfig2.resources
+D:\Coding\Coding\2CQR ICS\ClientSide\ClientSide\obj\x86\Debug\_2CQR.FormConfig1.resources
+D:\Coding\Coding\2CQR ICS\ClientSide\ClientSide\obj\x86\Debug\_2CQR.FormConfig3.resources
+D:\Coding\Coding\2CQR ICS\ClientSide\ClientSide\obj\x86\Debug\_2CQR.FormErr.resources
+D:\Coding\Coding\2CQR ICS\ClientSide\ClientSide\obj\x86\Debug\_2CQR.FormHelp.resources
+D:\Coding\Coding\2CQR ICS\ClientSide\ClientSide\obj\x86\Debug\_2CQR.FormLoad.resources
+D:\Coding\Coding\2CQR ICS\ClientSide\ClientSide\obj\x86\Debug\_2CQR.FormLogin.resources
+D:\Coding\Coding\2CQR ICS\ClientSide\ClientSide\obj\x86\Debug\_2CQR.FormMain0.resources
+D:\Coding\Coding\2CQR ICS\ClientSide\ClientSide\obj\x86\Debug\_2CQR.FormMainSes.resources
+D:\Coding\Coding\2CQR ICS\ClientSide\ClientSide\obj\x86\Debug\_2CQR.FormMainR.resources
+D:\Coding\Coding\2CQR ICS\ClientSide\ClientSide\obj\x86\Debug\_2CQR.FormTagging.resources
+D:\Coding\Coding\2CQR ICS\ClientSide\ClientSide\obj\x86\Debug\_2CQR.FormMainB.resources
+D:\Coding\Coding\2CQR ICS\ClientSide\ClientSide\obj\x86\Debug\_2CQR.FormMainA3.resources
+D:\Coding\Coding\2CQR ICS\ClientSide\ClientSide\obj\x86\Debug\_2CQR.FormMainA1.resources
+D:\Coding\Coding\2CQR ICS\ClientSide\ClientSide\obj\x86\Debug\_2CQR.FormMain1.resources
+D:\Coding\Coding\2CQR ICS\ClientSide\ClientSide\obj\x86\Debug\_2CQR.FormMain2.resources
+D:\Coding\Coding\2CQR ICS\ClientSide\ClientSide\obj\x86\Debug\_2CQR.FormMain3.resources
+D:\Coding\Coding\2CQR ICS\ClientSide\ClientSide\obj\x86\Debug\_2CQR.FormMainL.resources
+D:\Coding\Coding\2CQR ICS\ClientSide\ClientSide\obj\x86\Debug\_2CQR.FormPassword.resources
+D:\Coding\Coding\2CQR ICS\ClientSide\ClientSide\obj\x86\Debug\_2CQR.FormPopUp.resources
+D:\Coding\Coding\2CQR ICS\ClientSide\ClientSide\obj\x86\Debug\_2CQR.FormPrint.resources
+D:\Coding\Coding\2CQR ICS\ClientSide\ClientSide\obj\x86\Debug\_2CQR.inputMethod.CardReaderMT.resources
+D:\Coding\Coding\2CQR ICS\ClientSide\ClientSide\obj\x86\Debug\_2CQR.Layout.Layout1.resources
+D:\Coding\Coding\2CQR ICS\ClientSide\ClientSide\obj\x86\Debug\_2CQR.Properties.Resources.resources
+D:\Coding\Coding\2CQR ICS\ClientSide\ClientSide\obj\x86\Debug\ICS.csproj.GenerateResource.Cache
+D:\Coding\Coding\2CQR ICS\ClientSide\ClientSide\obj\x86\Debug\_2CQR_ICS.exe
+D:\Coding\Coding\2CQR ICS\ClientSide\ClientSide\obj\x86\Debug\_2CQR_ICS.pdb
+D:\Coding\Coding\2CQR ICS\ClientSide\ClientSide\obj\x86\Debug\ICS.csprojResolveAssemblyReference.cache
+D:\Development\5LatestCode\ICS\ClientSide\bin\Debug\_2CQR_ICS.exe.config
+D:\Development\5LatestCode\ICS\ClientSide\obj\x86\Debug\Interop.WMPLib.dll
+D:\Development\5LatestCode\ICS\ClientSide\obj\x86\Debug\AxInterop.WMPLib.dll
+D:\Development\5LatestCode\ICS\ClientSide\obj\x86\Debug\ICS.csproj.ResolveComReference.cache
+D:\Development\5LatestCode\ICS\ClientSide\obj\x86\Debug\_2CQR_ICS.exe
+D:\Development\5LatestCode\ICS\ClientSide\obj\x86\Debug\_2CQR_ICS.pdb
+D:\Github\ICS_Working_currently_july\Lib_ICS\ClientSide\bin\Debug\_2CQR_ICS.exe.config
+D:\Github\ICS_Working_currently_july\Lib_ICS\ClientSide\bin\Debug\_2CQR_ICS.exe
+D:\Github\ICS_Working_currently_july\Lib_ICS\ClientSide\bin\Debug\_2CQR_ICS.pdb
+D:\Github\ICS_Working_currently_july\Lib_ICS\ClientSide\bin\Debug\2CQRReports.dll
+D:\Github\ICS_Working_currently_july\Lib_ICS\ClientSide\bin\Debug\2CQRSl.dll
+D:\Github\ICS_Working_currently_july\Lib_ICS\ClientSide\bin\Debug\AxInterop.AcroPDFLib.dll
+D:\Github\ICS_Working_currently_july\Lib_ICS\ClientSide\bin\Debug\ClosedXML.dll
+D:\Github\ICS_Working_currently_july\Lib_ICS\ClientSide\bin\Debug\DocumentFormat.OpenXml.dll
+D:\Github\ICS_Working_currently_july\Lib_ICS\ClientSide\bin\Debug\ExcelNumberFormat.dll
+D:\Github\ICS_Working_currently_july\Lib_ICS\ClientSide\bin\Debug\getepay-sdk.dll
+D:\Github\ICS_Working_currently_july\Lib_ICS\ClientSide\bin\Debug\Google.Protobuf.dll
+D:\Github\ICS_Working_currently_july\Lib_ICS\ClientSide\bin\Debug\Interop.Zigzagee.HFReader.dll
+D:\Github\ICS_Working_currently_july\Lib_ICS\ClientSide\bin\Debug\itextsharp.dll
+D:\Github\ICS_Working_currently_july\Lib_ICS\ClientSide\bin\Debug\Microsoft.Web.WebView2.Core.dll
+D:\Github\ICS_Working_currently_july\Lib_ICS\ClientSide\bin\Debug\Microsoft.Web.WebView2.WinForms.dll
+D:\Github\ICS_Working_currently_july\Lib_ICS\ClientSide\bin\Debug\Microsoft.Web.WebView2.Wpf.dll
+D:\Github\ICS_Working_currently_july\Lib_ICS\ClientSide\bin\Debug\MySql.Data.dll
+D:\Github\ICS_Working_currently_july\Lib_ICS\ClientSide\bin\Debug\Newtonsoft.Json.dll
+D:\Github\ICS_Working_currently_july\Lib_ICS\ClientSide\bin\Debug\OBIDISC4NET.dll
+D:\Github\ICS_Working_currently_july\Lib_ICS\ClientSide\bin\Debug\OBIDISC4NETnative.dll
+D:\Github\ICS_Working_currently_july\Lib_ICS\ClientSide\bin\Debug\Suprema.UFDatabase.dll
+D:\Github\ICS_Working_currently_july\Lib_ICS\ClientSide\bin\Debug\System.ValueTuple.dll
+D:\Github\ICS_Working_currently_july\Lib_ICS\ClientSide\bin\Debug\System.Memory.dll
+D:\Github\ICS_Working_currently_july\Lib_ICS\ClientSide\bin\Debug\Google.Protobuf.xml
+D:\Github\ICS_Working_currently_july\Lib_ICS\ClientSide\bin\Debug\MySql.Data.xml
+D:\Github\ICS_Working_currently_july\Lib_ICS\ClientSide\bin\Debug\System.ValueTuple.xml
+D:\Github\ICS_Working_currently_july\Lib_ICS\ClientSide\bin\Debug\Interop.WMPLib.dll
+D:\Github\ICS_Working_currently_july\Lib_ICS\ClientSide\bin\Debug\AxInterop.WMPLib.dll
+D:\Github\ICS_Working_currently_july\Lib_ICS\ClientSide\obj\x86\Debug\Interop.WMPLib.dll
+D:\Github\ICS_Working_currently_july\Lib_ICS\ClientSide\obj\x86\Debug\AxInterop.WMPLib.dll
+D:\Github\ICS_Working_currently_july\Lib_ICS\ClientSide\obj\x86\Debug\ICS.csproj.ResolveComReference.cache
+D:\Github\ICS_Working_currently_july\Lib_ICS\ClientSide\obj\x86\Debug\_2CQR._2CQR.resources
+D:\Github\ICS_Working_currently_july\Lib_ICS\ClientSide\obj\x86\Debug\Report.ViewPDF.resources
+D:\Github\ICS_Working_currently_july\Lib_ICS\ClientSide\obj\x86\Debug\_2CQR.FormPeopleCounter.resources
+D:\Github\ICS_Working_currently_july\Lib_ICS\ClientSide\obj\x86\Debug\_2CQR.FormEM.resources
+D:\Github\ICS_Working_currently_july\Lib_ICS\ClientSide\obj\x86\Debug\_2CQR.FormBioEnroll.resources
+D:\Github\ICS_Working_currently_july\Lib_ICS\ClientSide\obj\x86\Debug\_2CQR.FormBiometricLogin.resources
+D:\Github\ICS_Working_currently_july\Lib_ICS\ClientSide\obj\x86\Debug\_2CQR.FormCatalog.resources
+D:\Github\ICS_Working_currently_july\Lib_ICS\ClientSide\obj\x86\Debug\_2CQR.FormConfig2.resources
+D:\Github\ICS_Working_currently_july\Lib_ICS\ClientSide\obj\x86\Debug\_2CQR.FormConfig1.resources
+D:\Github\ICS_Working_currently_july\Lib_ICS\ClientSide\obj\x86\Debug\_2CQR.FormConfig3.resources
+D:\Github\ICS_Working_currently_july\Lib_ICS\ClientSide\obj\x86\Debug\_2CQR.FormErr.resources
+D:\Github\ICS_Working_currently_july\Lib_ICS\ClientSide\obj\x86\Debug\_2CQR.FormHelp.resources
+D:\Github\ICS_Working_currently_july\Lib_ICS\ClientSide\obj\x86\Debug\_2CQR.FormLoad.resources
+D:\Github\ICS_Working_currently_july\Lib_ICS\ClientSide\obj\x86\Debug\_2CQR.FormLogin.resources
+D:\Github\ICS_Working_currently_july\Lib_ICS\ClientSide\obj\x86\Debug\_2CQR.FormMain0.resources
+D:\Github\ICS_Working_currently_july\Lib_ICS\ClientSide\obj\x86\Debug\_2CQR.FormMainPR.resources
+D:\Github\ICS_Working_currently_july\Lib_ICS\ClientSide\obj\x86\Debug\_2CQR.FormMainSes.resources
+D:\Github\ICS_Working_currently_july\Lib_ICS\ClientSide\obj\x86\Debug\_2CQR.FormMainR.resources
+D:\Github\ICS_Working_currently_july\Lib_ICS\ClientSide\obj\x86\Debug\_2CQR.FormManualDueDate.resources
+D:\Github\ICS_Working_currently_july\Lib_ICS\ClientSide\obj\x86\Debug\_2CQR.FormTagging.resources
+D:\Github\ICS_Working_currently_july\Lib_ICS\ClientSide\obj\x86\Debug\_2CQR.FormMainB.resources
+D:\Github\ICS_Working_currently_july\Lib_ICS\ClientSide\obj\x86\Debug\_2CQR.FormMainA3.resources
+D:\Github\ICS_Working_currently_july\Lib_ICS\ClientSide\obj\x86\Debug\_2CQR.FormMainA1.resources
+D:\Github\ICS_Working_currently_july\Lib_ICS\ClientSide\obj\x86\Debug\_2CQR.FormMain1.resources
+D:\Github\ICS_Working_currently_july\Lib_ICS\ClientSide\obj\x86\Debug\_2CQR.FormMain2.resources
+D:\Github\ICS_Working_currently_july\Lib_ICS\ClientSide\obj\x86\Debug\_2CQR.FormMain3.resources
+D:\Github\ICS_Working_currently_july\Lib_ICS\ClientSide\obj\x86\Debug\_2CQR.FormMainL.resources
+D:\Github\ICS_Working_currently_july\Lib_ICS\ClientSide\obj\x86\Debug\_2CQR.FormPassword.resources
+D:\Github\ICS_Working_currently_july\Lib_ICS\ClientSide\obj\x86\Debug\_2CQR.FormPopUp.resources
+D:\Github\ICS_Working_currently_july\Lib_ICS\ClientSide\obj\x86\Debug\_2CQR.FormPrint.resources
+D:\Github\ICS_Working_currently_july\Lib_ICS\ClientSide\obj\x86\Debug\_2CQR.inputMethod.CardReaderMT.resources
+D:\Github\ICS_Working_currently_july\Lib_ICS\ClientSide\obj\x86\Debug\_2CQR.Layout.Layout1.resources
+D:\Github\ICS_Working_currently_july\Lib_ICS\ClientSide\obj\x86\Debug\_2CQR.Properties.Resources.resources
+D:\Github\ICS_Working_currently_july\Lib_ICS\ClientSide\obj\x86\Debug\ICS.csproj.GenerateResource.cache
+D:\Github\ICS_Working_currently_july\Lib_ICS\ClientSide\obj\x86\Debug\ICS.csproj.CoreCompileInputs.cache
+D:\Github\ICS_Working_currently_july\Lib_ICS\ClientSide\obj\x86\Debug\ICS.csproj.CopyComplete
+D:\Github\ICS_Working_currently_july\Lib_ICS\ClientSide\obj\x86\Debug\_2CQR_ICS.exe
+D:\Github\ICS_Working_currently_july\Lib_ICS\ClientSide\obj\x86\Debug\_2CQR_ICS.pdb
+D:\Github\ICS_Working_currently_july\Lib_ICS\ClientSide\obj\x86\Debug\ICS.csproj.AssemblyReference.cache
+D:\KCL-ICS\Lib_ICS (2)\Lib_ICS\ClientSide\bin\Debug\_2CQR_ICS.exe.config
+D:\KCL-ICS\Lib_ICS (2)\Lib_ICS\ClientSide\bin\Debug\_2CQR_ICS.exe
+D:\KCL-ICS\Lib_ICS (2)\Lib_ICS\ClientSide\bin\Debug\_2CQR_ICS.pdb
+D:\KCL-ICS\Lib_ICS (2)\Lib_ICS\ClientSide\bin\Debug\2CQRReports.dll
+D:\KCL-ICS\Lib_ICS (2)\Lib_ICS\ClientSide\bin\Debug\2CQRSl.dll
+D:\KCL-ICS\Lib_ICS (2)\Lib_ICS\ClientSide\bin\Debug\AxInterop.AcroPDFLib.dll
+D:\KCL-ICS\Lib_ICS (2)\Lib_ICS\ClientSide\bin\Debug\BouncyCastle.Crypto.dll
+D:\KCL-ICS\Lib_ICS (2)\Lib_ICS\ClientSide\bin\Debug\ClosedXML.dll
+D:\KCL-ICS\Lib_ICS (2)\Lib_ICS\ClientSide\bin\Debug\DocumentFormat.OpenXml.dll
+D:\KCL-ICS\Lib_ICS (2)\Lib_ICS\ClientSide\bin\Debug\ExcelNumberFormat.dll
+D:\KCL-ICS\Lib_ICS (2)\Lib_ICS\ClientSide\bin\Debug\getepay-sdk.dll
+D:\KCL-ICS\Lib_ICS (2)\Lib_ICS\ClientSide\bin\Debug\Google.Protobuf.dll
+D:\KCL-ICS\Lib_ICS (2)\Lib_ICS\ClientSide\bin\Debug\Interop.Zigzagee.HFReader.dll
+D:\KCL-ICS\Lib_ICS (2)\Lib_ICS\ClientSide\bin\Debug\itextsharp.dll
+D:\KCL-ICS\Lib_ICS (2)\Lib_ICS\ClientSide\bin\Debug\K4os.Compression.LZ4.dll
+D:\KCL-ICS\Lib_ICS (2)\Lib_ICS\ClientSide\bin\Debug\K4os.Compression.LZ4.Streams.dll
+D:\KCL-ICS\Lib_ICS (2)\Lib_ICS\ClientSide\bin\Debug\K4os.Hash.xxHash.dll
+D:\KCL-ICS\Lib_ICS (2)\Lib_ICS\ClientSide\bin\Debug\Microsoft.Web.WebView2.Core.dll
+D:\KCL-ICS\Lib_ICS (2)\Lib_ICS\ClientSide\bin\Debug\Microsoft.Web.WebView2.WinForms.dll
+D:\KCL-ICS\Lib_ICS (2)\Lib_ICS\ClientSide\bin\Debug\Microsoft.Web.WebView2.Wpf.dll
+D:\KCL-ICS\Lib_ICS (2)\Lib_ICS\ClientSide\bin\Debug\MySql.Data.dll
+D:\KCL-ICS\Lib_ICS (2)\Lib_ICS\ClientSide\bin\Debug\Newtonsoft.Json.dll
+D:\KCL-ICS\Lib_ICS (2)\Lib_ICS\ClientSide\bin\Debug\OBIDISC4NET.dll
+D:\KCL-ICS\Lib_ICS (2)\Lib_ICS\ClientSide\bin\Debug\OBIDISC4NETnative.dll
+D:\KCL-ICS\Lib_ICS (2)\Lib_ICS\ClientSide\bin\Debug\Suprema.UFDatabase.dll
+D:\KCL-ICS\Lib_ICS (2)\Lib_ICS\ClientSide\bin\Debug\System.Buffers.dll
+D:\KCL-ICS\Lib_ICS (2)\Lib_ICS\ClientSide\bin\Debug\System.Memory.dll
+D:\KCL-ICS\Lib_ICS (2)\Lib_ICS\ClientSide\bin\Debug\System.Runtime.CompilerServices.Unsafe.dll
+D:\KCL-ICS\Lib_ICS (2)\Lib_ICS\ClientSide\bin\Debug\System.ValueTuple.dll
+D:\KCL-ICS\Lib_ICS (2)\Lib_ICS\ClientSide\bin\Debug\BouncyCastle.Crypto.xml
+D:\KCL-ICS\Lib_ICS (2)\Lib_ICS\ClientSide\bin\Debug\Google.Protobuf.pdb
+D:\KCL-ICS\Lib_ICS (2)\Lib_ICS\ClientSide\bin\Debug\Google.Protobuf.xml
+D:\KCL-ICS\Lib_ICS (2)\Lib_ICS\ClientSide\bin\Debug\K4os.Compression.LZ4.xml
+D:\KCL-ICS\Lib_ICS (2)\Lib_ICS\ClientSide\bin\Debug\K4os.Compression.LZ4.Streams.xml
+D:\KCL-ICS\Lib_ICS (2)\Lib_ICS\ClientSide\bin\Debug\K4os.Hash.xxHash.xml
+D:\KCL-ICS\Lib_ICS (2)\Lib_ICS\ClientSide\bin\Debug\MySql.Data.xml
+D:\KCL-ICS\Lib_ICS (2)\Lib_ICS\ClientSide\bin\Debug\System.Buffers.xml
+D:\KCL-ICS\Lib_ICS (2)\Lib_ICS\ClientSide\bin\Debug\System.Memory.xml
+D:\KCL-ICS\Lib_ICS (2)\Lib_ICS\ClientSide\bin\Debug\System.Runtime.CompilerServices.Unsafe.xml
+D:\KCL-ICS\Lib_ICS (2)\Lib_ICS\ClientSide\bin\Debug\System.ValueTuple.xml
+D:\KCL-ICS\Lib_ICS (2)\Lib_ICS\ClientSide\bin\Debug\Interop.WMPLib.dll
+D:\KCL-ICS\Lib_ICS (2)\Lib_ICS\ClientSide\bin\Debug\AxInterop.WMPLib.dll
+D:\KCL-ICS\Lib_ICS (2)\Lib_ICS\ClientSide\obj\x86\Debug\Interop.WMPLib.dll
+D:\KCL-ICS\Lib_ICS (2)\Lib_ICS\ClientSide\obj\x86\Debug\AxInterop.WMPLib.dll
+D:\KCL-ICS\Lib_ICS (2)\Lib_ICS\ClientSide\obj\x86\Debug\ICS.csproj.ResolveComReference.cache
+D:\KCL-ICS\Lib_ICS (2)\Lib_ICS\ClientSide\obj\x86\Debug\_2CQR._2CQR.resources
+D:\KCL-ICS\Lib_ICS (2)\Lib_ICS\ClientSide\obj\x86\Debug\Report.ViewPDF.resources
+D:\KCL-ICS\Lib_ICS (2)\Lib_ICS\ClientSide\obj\x86\Debug\_2CQR.FormPeopleCounter.resources
+D:\KCL-ICS\Lib_ICS (2)\Lib_ICS\ClientSide\obj\x86\Debug\_2CQR.FormEM.resources
+D:\KCL-ICS\Lib_ICS (2)\Lib_ICS\ClientSide\obj\x86\Debug\_2CQR.FormBioEnroll.resources
+D:\KCL-ICS\Lib_ICS (2)\Lib_ICS\ClientSide\obj\x86\Debug\_2CQR.FormBiometricLogin.resources
+D:\KCL-ICS\Lib_ICS (2)\Lib_ICS\ClientSide\obj\x86\Debug\_2CQR.FormCatalog.resources
+D:\KCL-ICS\Lib_ICS (2)\Lib_ICS\ClientSide\obj\x86\Debug\_2CQR.FormConfig2.resources
+D:\KCL-ICS\Lib_ICS (2)\Lib_ICS\ClientSide\obj\x86\Debug\_2CQR.FormConfig1.resources
+D:\KCL-ICS\Lib_ICS (2)\Lib_ICS\ClientSide\obj\x86\Debug\_2CQR.FormConfig3.resources
+D:\KCL-ICS\Lib_ICS (2)\Lib_ICS\ClientSide\obj\x86\Debug\_2CQR.FormErr.resources
+D:\KCL-ICS\Lib_ICS (2)\Lib_ICS\ClientSide\obj\x86\Debug\_2CQR.FormHelp.resources
+D:\KCL-ICS\Lib_ICS (2)\Lib_ICS\ClientSide\obj\x86\Debug\_2CQR.FormLoad.resources
+D:\KCL-ICS\Lib_ICS (2)\Lib_ICS\ClientSide\obj\x86\Debug\_2CQR.FormLogin.resources
+D:\KCL-ICS\Lib_ICS (2)\Lib_ICS\ClientSide\obj\x86\Debug\_2CQR.FormMain0.resources
+D:\KCL-ICS\Lib_ICS (2)\Lib_ICS\ClientSide\obj\x86\Debug\_2CQR.FormMainPR.resources
+D:\KCL-ICS\Lib_ICS (2)\Lib_ICS\ClientSide\obj\x86\Debug\_2CQR.FormMainSes.resources
+D:\KCL-ICS\Lib_ICS (2)\Lib_ICS\ClientSide\obj\x86\Debug\_2CQR.FormMainR.resources
+D:\KCL-ICS\Lib_ICS (2)\Lib_ICS\ClientSide\obj\x86\Debug\_2CQR.FormManualDueDate.resources
+D:\KCL-ICS\Lib_ICS (2)\Lib_ICS\ClientSide\obj\x86\Debug\_2CQR.FormTagging.resources
+D:\KCL-ICS\Lib_ICS (2)\Lib_ICS\ClientSide\obj\x86\Debug\_2CQR.FormMainB.resources
+D:\KCL-ICS\Lib_ICS (2)\Lib_ICS\ClientSide\obj\x86\Debug\_2CQR.FormMainA3.resources
+D:\KCL-ICS\Lib_ICS (2)\Lib_ICS\ClientSide\obj\x86\Debug\_2CQR.FormMainA1.resources
+D:\KCL-ICS\Lib_ICS (2)\Lib_ICS\ClientSide\obj\x86\Debug\_2CQR.FormMain1.resources
+D:\KCL-ICS\Lib_ICS (2)\Lib_ICS\ClientSide\obj\x86\Debug\_2CQR.FormMain2.resources
+D:\KCL-ICS\Lib_ICS (2)\Lib_ICS\ClientSide\obj\x86\Debug\_2CQR.FormMain3.resources
+D:\KCL-ICS\Lib_ICS (2)\Lib_ICS\ClientSide\obj\x86\Debug\_2CQR.FormMainL.resources
+D:\KCL-ICS\Lib_ICS (2)\Lib_ICS\ClientSide\obj\x86\Debug\_2CQR.FormPassword.resources
+D:\KCL-ICS\Lib_ICS (2)\Lib_ICS\ClientSide\obj\x86\Debug\_2CQR.FormPopUp.resources
+D:\KCL-ICS\Lib_ICS (2)\Lib_ICS\ClientSide\obj\x86\Debug\_2CQR.FormPrint.resources
+D:\KCL-ICS\Lib_ICS (2)\Lib_ICS\ClientSide\obj\x86\Debug\_2CQR.inputMethod.CardReaderMT.resources
+D:\KCL-ICS\Lib_ICS (2)\Lib_ICS\ClientSide\obj\x86\Debug\_2CQR.Layout.Layout1.resources
+D:\KCL-ICS\Lib_ICS (2)\Lib_ICS\ClientSide\obj\x86\Debug\_2CQR.Properties.Resources.resources
+D:\KCL-ICS\Lib_ICS (2)\Lib_ICS\ClientSide\obj\x86\Debug\ICS.csproj.GenerateResource.cache
+D:\KCL-ICS\Lib_ICS (2)\Lib_ICS\ClientSide\obj\x86\Debug\ICS.csproj.CoreCompileInputs.cache
+D:\KCL-ICS\Lib_ICS (2)\Lib_ICS\ClientSide\obj\x86\Debug\ICS.csproj.CopyComplete
+D:\KCL-ICS\Lib_ICS (2)\Lib_ICS\ClientSide\obj\x86\Debug\_2CQR_ICS.exe
+D:\KCL-ICS\Lib_ICS (2)\Lib_ICS\ClientSide\obj\x86\Debug\_2CQR_ICS.pdb
+D:\KCL-ICS\Lib_ICS (2)\Lib_ICS\ClientSide\obj\x86\Debug\ICS.csproj.AssemblyReference.cache
+D:\KCL-ICS\FRAMEWORK CHANGE\Lib_ICS\ClientSide\bin\Debug\_2CQR_ICS.exe.config
+D:\KCL-ICS\FRAMEWORK CHANGE\Lib_ICS\ClientSide\bin\Debug\_2CQR_ICS.exe
+D:\KCL-ICS\FRAMEWORK CHANGE\Lib_ICS\ClientSide\bin\Debug\_2CQR_ICS.pdb
+D:\KCL-ICS\FRAMEWORK CHANGE\Lib_ICS\ClientSide\bin\Debug\2CQRReports.dll
+D:\KCL-ICS\FRAMEWORK CHANGE\Lib_ICS\ClientSide\bin\Debug\2CQRSl.dll
+D:\KCL-ICS\FRAMEWORK CHANGE\Lib_ICS\ClientSide\bin\Debug\AxInterop.AcroPDFLib.dll
+D:\KCL-ICS\FRAMEWORK CHANGE\Lib_ICS\ClientSide\bin\Debug\BouncyCastle.Crypto.dll
+D:\KCL-ICS\FRAMEWORK CHANGE\Lib_ICS\ClientSide\bin\Debug\ClosedXML.dll
+D:\KCL-ICS\FRAMEWORK CHANGE\Lib_ICS\ClientSide\bin\Debug\DocumentFormat.OpenXml.dll
+D:\KCL-ICS\FRAMEWORK CHANGE\Lib_ICS\ClientSide\bin\Debug\ExcelNumberFormat.dll
+D:\KCL-ICS\FRAMEWORK CHANGE\Lib_ICS\ClientSide\bin\Debug\getepay-sdk.dll
+D:\KCL-ICS\FRAMEWORK CHANGE\Lib_ICS\ClientSide\bin\Debug\Google.Protobuf.dll
+D:\KCL-ICS\FRAMEWORK CHANGE\Lib_ICS\ClientSide\bin\Debug\Interop.Zigzagee.HFReader.dll
+D:\KCL-ICS\FRAMEWORK CHANGE\Lib_ICS\ClientSide\bin\Debug\itextsharp.dll
+D:\KCL-ICS\FRAMEWORK CHANGE\Lib_ICS\ClientSide\bin\Debug\Microsoft.Web.WebView2.Core.dll
+D:\KCL-ICS\FRAMEWORK CHANGE\Lib_ICS\ClientSide\bin\Debug\Microsoft.Web.WebView2.WinForms.dll
+D:\KCL-ICS\FRAMEWORK CHANGE\Lib_ICS\ClientSide\bin\Debug\Microsoft.Web.WebView2.Wpf.dll
+D:\KCL-ICS\FRAMEWORK CHANGE\Lib_ICS\ClientSide\bin\Debug\MySql.Data.dll
+D:\KCL-ICS\FRAMEWORK CHANGE\Lib_ICS\ClientSide\bin\Debug\Newtonsoft.Json.dll
+D:\KCL-ICS\FRAMEWORK CHANGE\Lib_ICS\ClientSide\bin\Debug\OBIDISC4NET.dll
+D:\KCL-ICS\FRAMEWORK CHANGE\Lib_ICS\ClientSide\bin\Debug\OBIDISC4NETnative.dll
+D:\KCL-ICS\FRAMEWORK CHANGE\Lib_ICS\ClientSide\bin\Debug\Suprema.UFDatabase.dll
+D:\KCL-ICS\FRAMEWORK CHANGE\Lib_ICS\ClientSide\bin\Debug\System.Buffers.dll
+D:\KCL-ICS\FRAMEWORK CHANGE\Lib_ICS\ClientSide\bin\Debug\System.Memory.dll
+D:\KCL-ICS\FRAMEWORK CHANGE\Lib_ICS\ClientSide\bin\Debug\System.Runtime.CompilerServices.Unsafe.dll
+D:\KCL-ICS\FRAMEWORK CHANGE\Lib_ICS\ClientSide\bin\Debug\System.ValueTuple.dll
+D:\KCL-ICS\FRAMEWORK CHANGE\Lib_ICS\ClientSide\bin\Debug\BouncyCastle.Crypto.xml
+D:\KCL-ICS\FRAMEWORK CHANGE\Lib_ICS\ClientSide\bin\Debug\Google.Protobuf.pdb
+D:\KCL-ICS\FRAMEWORK CHANGE\Lib_ICS\ClientSide\bin\Debug\Google.Protobuf.xml
+D:\KCL-ICS\FRAMEWORK CHANGE\Lib_ICS\ClientSide\bin\Debug\MySql.Data.xml
+D:\KCL-ICS\FRAMEWORK CHANGE\Lib_ICS\ClientSide\bin\Debug\System.Buffers.xml
+D:\KCL-ICS\FRAMEWORK CHANGE\Lib_ICS\ClientSide\bin\Debug\System.Memory.xml
+D:\KCL-ICS\FRAMEWORK CHANGE\Lib_ICS\ClientSide\bin\Debug\System.Runtime.CompilerServices.Unsafe.xml
+D:\KCL-ICS\FRAMEWORK CHANGE\Lib_ICS\ClientSide\bin\Debug\System.ValueTuple.xml
+D:\KCL-ICS\FRAMEWORK CHANGE\Lib_ICS\ClientSide\bin\Debug\Interop.WMPLib.dll
+D:\KCL-ICS\FRAMEWORK CHANGE\Lib_ICS\ClientSide\bin\Debug\AxInterop.WMPLib.dll
+D:\KCL-ICS\FRAMEWORK CHANGE\Lib_ICS\ClientSide\obj\x86\Debug\ICS.csproj.AssemblyReference.cache
+D:\KCL-ICS\FRAMEWORK CHANGE\Lib_ICS\ClientSide\obj\x86\Debug\Interop.WMPLib.dll
+D:\KCL-ICS\FRAMEWORK CHANGE\Lib_ICS\ClientSide\obj\x86\Debug\AxInterop.WMPLib.dll
+D:\KCL-ICS\FRAMEWORK CHANGE\Lib_ICS\ClientSide\obj\x86\Debug\ICS.csproj.ResolveComReference.cache
+D:\KCL-ICS\FRAMEWORK CHANGE\Lib_ICS\ClientSide\obj\x86\Debug\_2CQR._2CQR.resources
+D:\KCL-ICS\FRAMEWORK CHANGE\Lib_ICS\ClientSide\obj\x86\Debug\Report.ViewPDF.resources
+D:\KCL-ICS\FRAMEWORK CHANGE\Lib_ICS\ClientSide\obj\x86\Debug\_2CQR.FormPeopleCounter.resources
+D:\KCL-ICS\FRAMEWORK CHANGE\Lib_ICS\ClientSide\obj\x86\Debug\_2CQR.FormEM.resources
+D:\KCL-ICS\FRAMEWORK CHANGE\Lib_ICS\ClientSide\obj\x86\Debug\_2CQR.FormBioEnroll.resources
+D:\KCL-ICS\FRAMEWORK CHANGE\Lib_ICS\ClientSide\obj\x86\Debug\_2CQR.FormBiometricLogin.resources
+D:\KCL-ICS\FRAMEWORK CHANGE\Lib_ICS\ClientSide\obj\x86\Debug\_2CQR.FormCatalog.resources
+D:\KCL-ICS\FRAMEWORK CHANGE\Lib_ICS\ClientSide\obj\x86\Debug\_2CQR.FormConfig2.resources
+D:\KCL-ICS\FRAMEWORK CHANGE\Lib_ICS\ClientSide\obj\x86\Debug\_2CQR.FormConfig1.resources
+D:\KCL-ICS\FRAMEWORK CHANGE\Lib_ICS\ClientSide\obj\x86\Debug\_2CQR.FormConfig3.resources
+D:\KCL-ICS\FRAMEWORK CHANGE\Lib_ICS\ClientSide\obj\x86\Debug\_2CQR.FormErr.resources
+D:\KCL-ICS\FRAMEWORK CHANGE\Lib_ICS\ClientSide\obj\x86\Debug\_2CQR.FormHelp.resources
+D:\KCL-ICS\FRAMEWORK CHANGE\Lib_ICS\ClientSide\obj\x86\Debug\_2CQR.FormLoad.resources
+D:\KCL-ICS\FRAMEWORK CHANGE\Lib_ICS\ClientSide\obj\x86\Debug\_2CQR.FormLogin.resources
+D:\KCL-ICS\FRAMEWORK CHANGE\Lib_ICS\ClientSide\obj\x86\Debug\_2CQR.FormMain0.resources
+D:\KCL-ICS\FRAMEWORK CHANGE\Lib_ICS\ClientSide\obj\x86\Debug\_2CQR.FormMainPR.resources
+D:\KCL-ICS\FRAMEWORK CHANGE\Lib_ICS\ClientSide\obj\x86\Debug\_2CQR.FormMainSes.resources
+D:\KCL-ICS\FRAMEWORK CHANGE\Lib_ICS\ClientSide\obj\x86\Debug\_2CQR.FormMainR.resources
+D:\KCL-ICS\FRAMEWORK CHANGE\Lib_ICS\ClientSide\obj\x86\Debug\_2CQR.FormManualDueDate.resources
+D:\KCL-ICS\FRAMEWORK CHANGE\Lib_ICS\ClientSide\obj\x86\Debug\_2CQR.FormTagging.resources
+D:\KCL-ICS\FRAMEWORK CHANGE\Lib_ICS\ClientSide\obj\x86\Debug\_2CQR.FormMainB.resources
+D:\KCL-ICS\FRAMEWORK CHANGE\Lib_ICS\ClientSide\obj\x86\Debug\_2CQR.FormMainA3.resources
+D:\KCL-ICS\FRAMEWORK CHANGE\Lib_ICS\ClientSide\obj\x86\Debug\_2CQR.FormMainA1.resources
+D:\KCL-ICS\FRAMEWORK CHANGE\Lib_ICS\ClientSide\obj\x86\Debug\_2CQR.FormMain1.resources
+D:\KCL-ICS\FRAMEWORK CHANGE\Lib_ICS\ClientSide\obj\x86\Debug\_2CQR.FormMain2.resources
+D:\KCL-ICS\FRAMEWORK CHANGE\Lib_ICS\ClientSide\obj\x86\Debug\_2CQR.FormMain3.resources
+D:\KCL-ICS\FRAMEWORK CHANGE\Lib_ICS\ClientSide\obj\x86\Debug\_2CQR.FormMainL.resources
+D:\KCL-ICS\FRAMEWORK CHANGE\Lib_ICS\ClientSide\obj\x86\Debug\_2CQR.FormPassword.resources
+D:\KCL-ICS\FRAMEWORK CHANGE\Lib_ICS\ClientSide\obj\x86\Debug\_2CQR.FormPopUp.resources
+D:\KCL-ICS\FRAMEWORK CHANGE\Lib_ICS\ClientSide\obj\x86\Debug\_2CQR.FormPrint.resources
+D:\KCL-ICS\FRAMEWORK CHANGE\Lib_ICS\ClientSide\obj\x86\Debug\_2CQR.inputMethod.CardReaderMT.resources
+D:\KCL-ICS\FRAMEWORK CHANGE\Lib_ICS\ClientSide\obj\x86\Debug\_2CQR.Layout.Layout1.resources
+D:\KCL-ICS\FRAMEWORK CHANGE\Lib_ICS\ClientSide\obj\x86\Debug\_2CQR.Properties.Resources.resources
+D:\KCL-ICS\FRAMEWORK CHANGE\Lib_ICS\ClientSide\obj\x86\Debug\ICS.csproj.GenerateResource.cache
+D:\KCL-ICS\FRAMEWORK CHANGE\Lib_ICS\ClientSide\obj\x86\Debug\ICS.csproj.CoreCompileInputs.cache
+D:\KCL-ICS\FRAMEWORK CHANGE\Lib_ICS\ClientSide\obj\x86\Debug\ICS.csproj.Up2Date
+D:\KCL-ICS\FRAMEWORK CHANGE\Lib_ICS\ClientSide\obj\x86\Debug\_2CQR_ICS.exe
+D:\KCL-ICS\FRAMEWORK CHANGE\Lib_ICS\ClientSide\obj\x86\Debug\_2CQR_ICS.pdb
+D:\KCL-ICS\FRAMEWORK CHANGE\Lib_ICS\Lib_ICS\ClientSide\bin\Debug\_2CQR_ICS.exe.config
+D:\KCL-ICS\FRAMEWORK CHANGE\Lib_ICS\Lib_ICS\ClientSide\bin\Debug\_2CQR_ICS.exe
+D:\KCL-ICS\FRAMEWORK CHANGE\Lib_ICS\Lib_ICS\ClientSide\bin\Debug\_2CQR_ICS.pdb
+D:\KCL-ICS\FRAMEWORK CHANGE\Lib_ICS\Lib_ICS\ClientSide\bin\Debug\2CQRReports.dll
+D:\KCL-ICS\FRAMEWORK CHANGE\Lib_ICS\Lib_ICS\ClientSide\bin\Debug\2CQRSl.dll
+D:\KCL-ICS\FRAMEWORK CHANGE\Lib_ICS\Lib_ICS\ClientSide\bin\Debug\AxInterop.AcroPDFLib.dll
+D:\KCL-ICS\FRAMEWORK CHANGE\Lib_ICS\Lib_ICS\ClientSide\bin\Debug\BouncyCastle.Crypto.dll
+D:\KCL-ICS\FRAMEWORK CHANGE\Lib_ICS\Lib_ICS\ClientSide\bin\Debug\ClosedXML.dll
+D:\KCL-ICS\FRAMEWORK CHANGE\Lib_ICS\Lib_ICS\ClientSide\bin\Debug\DocumentFormat.OpenXml.dll
+D:\KCL-ICS\FRAMEWORK CHANGE\Lib_ICS\Lib_ICS\ClientSide\bin\Debug\ExcelNumberFormat.dll
+D:\KCL-ICS\FRAMEWORK CHANGE\Lib_ICS\Lib_ICS\ClientSide\bin\Debug\getepay-sdk.dll
+D:\KCL-ICS\FRAMEWORK CHANGE\Lib_ICS\Lib_ICS\ClientSide\bin\Debug\Google.Protobuf.dll
+D:\KCL-ICS\FRAMEWORK CHANGE\Lib_ICS\Lib_ICS\ClientSide\bin\Debug\Interop.Zigzagee.HFReader.dll
+D:\KCL-ICS\FRAMEWORK CHANGE\Lib_ICS\Lib_ICS\ClientSide\bin\Debug\itextsharp.dll
+D:\KCL-ICS\FRAMEWORK CHANGE\Lib_ICS\Lib_ICS\ClientSide\bin\Debug\Microsoft.Web.WebView2.Core.dll
+D:\KCL-ICS\FRAMEWORK CHANGE\Lib_ICS\Lib_ICS\ClientSide\bin\Debug\Microsoft.Web.WebView2.WinForms.dll
+D:\KCL-ICS\FRAMEWORK CHANGE\Lib_ICS\Lib_ICS\ClientSide\bin\Debug\Microsoft.Web.WebView2.Wpf.dll
+D:\KCL-ICS\FRAMEWORK CHANGE\Lib_ICS\Lib_ICS\ClientSide\bin\Debug\MySql.Data.dll
+D:\KCL-ICS\FRAMEWORK CHANGE\Lib_ICS\Lib_ICS\ClientSide\bin\Debug\Newtonsoft.Json.dll
+D:\KCL-ICS\FRAMEWORK CHANGE\Lib_ICS\Lib_ICS\ClientSide\bin\Debug\OBIDISC4NET.dll
+D:\KCL-ICS\FRAMEWORK CHANGE\Lib_ICS\Lib_ICS\ClientSide\bin\Debug\OBIDISC4NETnative.dll
+D:\KCL-ICS\FRAMEWORK CHANGE\Lib_ICS\Lib_ICS\ClientSide\bin\Debug\Suprema.UFDatabase.dll
+D:\KCL-ICS\FRAMEWORK CHANGE\Lib_ICS\Lib_ICS\ClientSide\bin\Debug\System.Buffers.dll
+D:\KCL-ICS\FRAMEWORK CHANGE\Lib_ICS\Lib_ICS\ClientSide\bin\Debug\System.Memory.dll
+D:\KCL-ICS\FRAMEWORK CHANGE\Lib_ICS\Lib_ICS\ClientSide\bin\Debug\System.Runtime.CompilerServices.Unsafe.dll
+D:\KCL-ICS\FRAMEWORK CHANGE\Lib_ICS\Lib_ICS\ClientSide\bin\Debug\System.ValueTuple.dll
+D:\KCL-ICS\FRAMEWORK CHANGE\Lib_ICS\Lib_ICS\ClientSide\bin\Debug\BouncyCastle.Crypto.xml
+D:\KCL-ICS\FRAMEWORK CHANGE\Lib_ICS\Lib_ICS\ClientSide\bin\Debug\Google.Protobuf.pdb
+D:\KCL-ICS\FRAMEWORK CHANGE\Lib_ICS\Lib_ICS\ClientSide\bin\Debug\Google.Protobuf.xml
+D:\KCL-ICS\FRAMEWORK CHANGE\Lib_ICS\Lib_ICS\ClientSide\bin\Debug\MySql.Data.xml
+D:\KCL-ICS\FRAMEWORK CHANGE\Lib_ICS\Lib_ICS\ClientSide\bin\Debug\System.Buffers.xml
+D:\KCL-ICS\FRAMEWORK CHANGE\Lib_ICS\Lib_ICS\ClientSide\bin\Debug\System.Memory.xml
+D:\KCL-ICS\FRAMEWORK CHANGE\Lib_ICS\Lib_ICS\ClientSide\bin\Debug\System.Runtime.CompilerServices.Unsafe.xml
+D:\KCL-ICS\FRAMEWORK CHANGE\Lib_ICS\Lib_ICS\ClientSide\bin\Debug\System.ValueTuple.xml
+D:\KCL-ICS\FRAMEWORK CHANGE\Lib_ICS\Lib_ICS\ClientSide\bin\Debug\Interop.WMPLib.dll
+D:\KCL-ICS\FRAMEWORK CHANGE\Lib_ICS\Lib_ICS\ClientSide\bin\Debug\AxInterop.WMPLib.dll
+D:\KCL-ICS\FRAMEWORK CHANGE\Lib_ICS\Lib_ICS\ClientSide\obj\x86\Debug\Interop.WMPLib.dll
+D:\KCL-ICS\FRAMEWORK CHANGE\Lib_ICS\Lib_ICS\ClientSide\obj\x86\Debug\AxInterop.WMPLib.dll
+D:\KCL-ICS\FRAMEWORK CHANGE\Lib_ICS\Lib_ICS\ClientSide\obj\x86\Debug\ICS.csproj.ResolveComReference.cache
+D:\KCL-ICS\FRAMEWORK CHANGE\Lib_ICS\Lib_ICS\ClientSide\obj\x86\Debug\_2CQR._2CQR.resources
+D:\KCL-ICS\FRAMEWORK CHANGE\Lib_ICS\Lib_ICS\ClientSide\obj\x86\Debug\Report.ViewPDF.resources
+D:\KCL-ICS\FRAMEWORK CHANGE\Lib_ICS\Lib_ICS\ClientSide\obj\x86\Debug\_2CQR.FormPeopleCounter.resources
+D:\KCL-ICS\FRAMEWORK CHANGE\Lib_ICS\Lib_ICS\ClientSide\obj\x86\Debug\_2CQR.FormEM.resources
+D:\KCL-ICS\FRAMEWORK CHANGE\Lib_ICS\Lib_ICS\ClientSide\obj\x86\Debug\_2CQR.FormBioEnroll.resources
+D:\KCL-ICS\FRAMEWORK CHANGE\Lib_ICS\Lib_ICS\ClientSide\obj\x86\Debug\_2CQR.FormBiometricLogin.resources
+D:\KCL-ICS\FRAMEWORK CHANGE\Lib_ICS\Lib_ICS\ClientSide\obj\x86\Debug\_2CQR.FormCardLogin.resources
+D:\KCL-ICS\FRAMEWORK CHANGE\Lib_ICS\Lib_ICS\ClientSide\obj\x86\Debug\_2CQR.FormCatalog.resources
+D:\KCL-ICS\FRAMEWORK CHANGE\Lib_ICS\Lib_ICS\ClientSide\obj\x86\Debug\_2CQR.FormConfig2.resources
+D:\KCL-ICS\FRAMEWORK CHANGE\Lib_ICS\Lib_ICS\ClientSide\obj\x86\Debug\_2CQR.FormConfig1.resources
+D:\KCL-ICS\FRAMEWORK CHANGE\Lib_ICS\Lib_ICS\ClientSide\obj\x86\Debug\_2CQR.FormConfig3.resources
+D:\KCL-ICS\FRAMEWORK CHANGE\Lib_ICS\Lib_ICS\ClientSide\obj\x86\Debug\_2CQR.FormErr.resources
+D:\KCL-ICS\FRAMEWORK CHANGE\Lib_ICS\Lib_ICS\ClientSide\obj\x86\Debug\_2CQR.FormHelp.resources
+D:\KCL-ICS\FRAMEWORK CHANGE\Lib_ICS\Lib_ICS\ClientSide\obj\x86\Debug\_2CQR.FormLoad.resources
+D:\KCL-ICS\FRAMEWORK CHANGE\Lib_ICS\Lib_ICS\ClientSide\obj\x86\Debug\_2CQR.FormLogin.resources
+D:\KCL-ICS\FRAMEWORK CHANGE\Lib_ICS\Lib_ICS\ClientSide\obj\x86\Debug\_2CQR.FormMain0.resources
+D:\KCL-ICS\FRAMEWORK CHANGE\Lib_ICS\Lib_ICS\ClientSide\obj\x86\Debug\_2CQR.FormMainPR.resources
+D:\KCL-ICS\FRAMEWORK CHANGE\Lib_ICS\Lib_ICS\ClientSide\obj\x86\Debug\_2CQR.FormMainSes.resources
+D:\KCL-ICS\FRAMEWORK CHANGE\Lib_ICS\Lib_ICS\ClientSide\obj\x86\Debug\_2CQR.FormMainR.resources
+D:\KCL-ICS\FRAMEWORK CHANGE\Lib_ICS\Lib_ICS\ClientSide\obj\x86\Debug\_2CQR.FormManualDueDate.resources
+D:\KCL-ICS\FRAMEWORK CHANGE\Lib_ICS\Lib_ICS\ClientSide\obj\x86\Debug\_2CQR.FormPolicy.resources
+D:\KCL-ICS\FRAMEWORK CHANGE\Lib_ICS\Lib_ICS\ClientSide\obj\x86\Debug\_2CQR.FormTagging.resources
+D:\KCL-ICS\FRAMEWORK CHANGE\Lib_ICS\Lib_ICS\ClientSide\obj\x86\Debug\_2CQR.FormMainB.resources
+D:\KCL-ICS\FRAMEWORK CHANGE\Lib_ICS\Lib_ICS\ClientSide\obj\x86\Debug\_2CQR.FormMainA3.resources
+D:\KCL-ICS\FRAMEWORK CHANGE\Lib_ICS\Lib_ICS\ClientSide\obj\x86\Debug\_2CQR.FormMainA1.resources
+D:\KCL-ICS\FRAMEWORK CHANGE\Lib_ICS\Lib_ICS\ClientSide\obj\x86\Debug\_2CQR.FormMain1.resources
+D:\KCL-ICS\FRAMEWORK CHANGE\Lib_ICS\Lib_ICS\ClientSide\obj\x86\Debug\_2CQR.FormMain2.resources
+D:\KCL-ICS\FRAMEWORK CHANGE\Lib_ICS\Lib_ICS\ClientSide\obj\x86\Debug\_2CQR.FormMain3.resources
+D:\KCL-ICS\FRAMEWORK CHANGE\Lib_ICS\Lib_ICS\ClientSide\obj\x86\Debug\_2CQR.FormMainL.resources
+D:\KCL-ICS\FRAMEWORK CHANGE\Lib_ICS\Lib_ICS\ClientSide\obj\x86\Debug\_2CQR.FormPassword.resources
+D:\KCL-ICS\FRAMEWORK CHANGE\Lib_ICS\Lib_ICS\ClientSide\obj\x86\Debug\_2CQR.FormPopUp.resources
+D:\KCL-ICS\FRAMEWORK CHANGE\Lib_ICS\Lib_ICS\ClientSide\obj\x86\Debug\_2CQR.FormPrint.resources
+D:\KCL-ICS\FRAMEWORK CHANGE\Lib_ICS\Lib_ICS\ClientSide\obj\x86\Debug\_2CQR.inputMethod.CardReaderMT.resources
+D:\KCL-ICS\FRAMEWORK CHANGE\Lib_ICS\Lib_ICS\ClientSide\obj\x86\Debug\_2CQR.Layout.Layout1.resources
+D:\KCL-ICS\FRAMEWORK CHANGE\Lib_ICS\Lib_ICS\ClientSide\obj\x86\Debug\_2CQR.Properties.Resources.resources
+D:\KCL-ICS\FRAMEWORK CHANGE\Lib_ICS\Lib_ICS\ClientSide\obj\x86\Debug\ICS.csproj.GenerateResource.cache
+D:\KCL-ICS\FRAMEWORK CHANGE\Lib_ICS\Lib_ICS\ClientSide\obj\x86\Debug\ICS.csproj.CoreCompileInputs.cache
+D:\KCL-ICS\FRAMEWORK CHANGE\Lib_ICS\Lib_ICS\ClientSide\obj\x86\Debug\ICS.csproj.CopyComplete
+D:\KCL-ICS\FRAMEWORK CHANGE\Lib_ICS\Lib_ICS\ClientSide\obj\x86\Debug\_2CQR_ICS.exe
+D:\KCL-ICS\FRAMEWORK CHANGE\Lib_ICS\Lib_ICS\ClientSide\obj\x86\Debug\_2CQR_ICS.pdb
+D:\KCL-ICS\FRAMEWORK CHANGE\Lib_ICS\Lib_ICS\ClientSide\obj\x86\Debug\ICS.csproj.AssemblyReference.cache
+D:\Github\Lib_ICS\ClientSide\bin\Debug\_2CQR_ICS.exe.config
+D:\Github\Lib_ICS\ClientSide\bin\Debug\_2CQR_ICS.exe
+D:\Github\Lib_ICS\ClientSide\bin\Debug\_2CQR_ICS.pdb
+D:\Github\Lib_ICS\ClientSide\bin\Debug\2CQRReports.dll
+D:\Github\Lib_ICS\ClientSide\bin\Debug\2CQRSl.dll
+D:\Github\Lib_ICS\ClientSide\bin\Debug\AxInterop.AcroPDFLib.dll
+D:\Github\Lib_ICS\ClientSide\bin\Debug\BouncyCastle.Crypto.dll
+D:\Github\Lib_ICS\ClientSide\bin\Debug\ClosedXML.dll
+D:\Github\Lib_ICS\ClientSide\bin\Debug\DocumentFormat.OpenXml.dll
+D:\Github\Lib_ICS\ClientSide\bin\Debug\ExcelNumberFormat.dll
+D:\Github\Lib_ICS\ClientSide\bin\Debug\getepay-sdk.dll
+D:\Github\Lib_ICS\ClientSide\bin\Debug\Google.Protobuf.dll
+D:\Github\Lib_ICS\ClientSide\bin\Debug\Interop.Zigzagee.HFReader.dll
+D:\Github\Lib_ICS\ClientSide\bin\Debug\itextsharp.dll
+D:\Github\Lib_ICS\ClientSide\bin\Debug\Microsoft.Web.WebView2.Core.dll
+D:\Github\Lib_ICS\ClientSide\bin\Debug\Microsoft.Web.WebView2.WinForms.dll
+D:\Github\Lib_ICS\ClientSide\bin\Debug\Microsoft.Web.WebView2.Wpf.dll
+D:\Github\Lib_ICS\ClientSide\bin\Debug\MySql.Data.dll
+D:\Github\Lib_ICS\ClientSide\bin\Debug\Newtonsoft.Json.dll
+D:\Github\Lib_ICS\ClientSide\bin\Debug\OBIDISC4NET.dll
+D:\Github\Lib_ICS\ClientSide\bin\Debug\OBIDISC4NETnative.dll
+D:\Github\Lib_ICS\ClientSide\bin\Debug\Suprema.UFDatabase.dll
+D:\Github\Lib_ICS\ClientSide\bin\Debug\System.Buffers.dll
+D:\Github\Lib_ICS\ClientSide\bin\Debug\System.Memory.dll
+D:\Github\Lib_ICS\ClientSide\bin\Debug\System.Runtime.CompilerServices.Unsafe.dll
+D:\Github\Lib_ICS\ClientSide\bin\Debug\System.ValueTuple.dll
+D:\Github\Lib_ICS\ClientSide\bin\Debug\BouncyCastle.Crypto.xml
+D:\Github\Lib_ICS\ClientSide\bin\Debug\Google.Protobuf.pdb
+D:\Github\Lib_ICS\ClientSide\bin\Debug\Google.Protobuf.xml
+D:\Github\Lib_ICS\ClientSide\bin\Debug\MySql.Data.xml
+D:\Github\Lib_ICS\ClientSide\bin\Debug\System.Buffers.xml
+D:\Github\Lib_ICS\ClientSide\bin\Debug\System.Memory.xml
+D:\Github\Lib_ICS\ClientSide\bin\Debug\System.Runtime.CompilerServices.Unsafe.xml
+D:\Github\Lib_ICS\ClientSide\bin\Debug\System.ValueTuple.xml
+D:\Github\Lib_ICS\ClientSide\bin\Debug\Interop.WMPLib.dll
+D:\Github\Lib_ICS\ClientSide\bin\Debug\AxInterop.WMPLib.dll
+D:\Github\Lib_ICS\ClientSide\obj\x86\Debug\ICS.csproj.AssemblyReference.cache
+D:\Github\Lib_ICS\ClientSide\obj\x86\Debug\Interop.WMPLib.dll
+D:\Github\Lib_ICS\ClientSide\obj\x86\Debug\AxInterop.WMPLib.dll
+D:\Github\Lib_ICS\ClientSide\obj\x86\Debug\ICS.csproj.ResolveComReference.cache
+D:\Github\Lib_ICS\ClientSide\obj\x86\Debug\_2CQR._2CQR.resources
+D:\Github\Lib_ICS\ClientSide\obj\x86\Debug\Report.ViewPDF.resources
+D:\Github\Lib_ICS\ClientSide\obj\x86\Debug\_2CQR.FormPeopleCounter.resources
+D:\Github\Lib_ICS\ClientSide\obj\x86\Debug\_2CQR.FormEM.resources
+D:\Github\Lib_ICS\ClientSide\obj\x86\Debug\_2CQR.FormBioEnroll.resources
+D:\Github\Lib_ICS\ClientSide\obj\x86\Debug\_2CQR.FormBiometricLogin.resources
+D:\Github\Lib_ICS\ClientSide\obj\x86\Debug\_2CQR.FormCardLogin.resources
+D:\Github\Lib_ICS\ClientSide\obj\x86\Debug\_2CQR.FormCatalog.resources
+D:\Github\Lib_ICS\ClientSide\obj\x86\Debug\_2CQR.FormConfig2.resources
+D:\Github\Lib_ICS\ClientSide\obj\x86\Debug\_2CQR.FormConfig1.resources
+D:\Github\Lib_ICS\ClientSide\obj\x86\Debug\_2CQR.FormConfig3.resources
+D:\Github\Lib_ICS\ClientSide\obj\x86\Debug\_2CQR.FormErr.resources
+D:\Github\Lib_ICS\ClientSide\obj\x86\Debug\_2CQR.FormHelp.resources
+D:\Github\Lib_ICS\ClientSide\obj\x86\Debug\_2CQR.FormLoad.resources
+D:\Github\Lib_ICS\ClientSide\obj\x86\Debug\_2CQR.FormLogin.resources
+D:\Github\Lib_ICS\ClientSide\obj\x86\Debug\_2CQR.FormMain0.resources
+D:\Github\Lib_ICS\ClientSide\obj\x86\Debug\_2CQR.FormMainPR.resources
+D:\Github\Lib_ICS\ClientSide\obj\x86\Debug\_2CQR.FormMainSes.resources
+D:\Github\Lib_ICS\ClientSide\obj\x86\Debug\_2CQR.FormMainR.resources
+D:\Github\Lib_ICS\ClientSide\obj\x86\Debug\_2CQR.FormManualDueDate.resources
+D:\Github\Lib_ICS\ClientSide\obj\x86\Debug\_2CQR.FormPolicy.resources
+D:\Github\Lib_ICS\ClientSide\obj\x86\Debug\_2CQR.FormTagging.resources
+D:\Github\Lib_ICS\ClientSide\obj\x86\Debug\_2CQR.FormMainB.resources
+D:\Github\Lib_ICS\ClientSide\obj\x86\Debug\_2CQR.FormMainA3.resources
+D:\Github\Lib_ICS\ClientSide\obj\x86\Debug\_2CQR.FormMainA1.resources
+D:\Github\Lib_ICS\ClientSide\obj\x86\Debug\_2CQR.FormMain1.resources
+D:\Github\Lib_ICS\ClientSide\obj\x86\Debug\_2CQR.FormMain2.resources
+D:\Github\Lib_ICS\ClientSide\obj\x86\Debug\_2CQR.FormMain3.resources
+D:\Github\Lib_ICS\ClientSide\obj\x86\Debug\_2CQR.FormMainL.resources
+D:\Github\Lib_ICS\ClientSide\obj\x86\Debug\_2CQR.FormPassword.resources
+D:\Github\Lib_ICS\ClientSide\obj\x86\Debug\_2CQR.FormPopUp.resources
+D:\Github\Lib_ICS\ClientSide\obj\x86\Debug\_2CQR.FormPrint.resources
+D:\Github\Lib_ICS\ClientSide\obj\x86\Debug\_2CQR.inputMethod.CardReaderMT.resources
+D:\Github\Lib_ICS\ClientSide\obj\x86\Debug\_2CQR.Layout.Layout1.resources
+D:\Github\Lib_ICS\ClientSide\obj\x86\Debug\_2CQR.Properties.Resources.resources
+D:\Github\Lib_ICS\ClientSide\obj\x86\Debug\ICS.csproj.GenerateResource.cache
+D:\Github\Lib_ICS\ClientSide\obj\x86\Debug\ICS.csproj.CoreCompileInputs.cache
+D:\Github\Lib_ICS\ClientSide\obj\x86\Debug\ICS.csproj.CopyComplete
+D:\Github\Lib_ICS\ClientSide\obj\x86\Debug\_2CQR_ICS.exe
+D:\Github\Lib_ICS\ClientSide\obj\x86\Debug\_2CQR_ICS.pdb
+D:\Github\FG_NewReader\Lib_ICS\ClientSide\bin\Debug\_2CQR_ICS.exe.config
+D:\Github\FG_NewReader\Lib_ICS\ClientSide\bin\Debug\_2CQR_ICS.exe
+D:\Github\FG_NewReader\Lib_ICS\ClientSide\bin\Debug\_2CQR_ICS.pdb
+D:\Github\FG_NewReader\Lib_ICS\ClientSide\bin\Debug\2CQRReports.dll
+D:\Github\FG_NewReader\Lib_ICS\ClientSide\bin\Debug\2CQRSl.dll
+D:\Github\FG_NewReader\Lib_ICS\ClientSide\bin\Debug\AxInterop.AcroPDFLib.dll
+D:\Github\FG_NewReader\Lib_ICS\ClientSide\bin\Debug\BouncyCastle.Crypto.dll
+D:\Github\FG_NewReader\Lib_ICS\ClientSide\bin\Debug\ClosedXML.dll
+D:\Github\FG_NewReader\Lib_ICS\ClientSide\bin\Debug\DocumentFormat.OpenXml.dll
+D:\Github\FG_NewReader\Lib_ICS\ClientSide\bin\Debug\ExcelNumberFormat.dll
+D:\Github\FG_NewReader\Lib_ICS\ClientSide\bin\Debug\getepay-sdk.dll
+D:\Github\FG_NewReader\Lib_ICS\ClientSide\bin\Debug\Google.Protobuf.dll
+D:\Github\FG_NewReader\Lib_ICS\ClientSide\bin\Debug\Interop.Zigzagee.HFReader.dll
+D:\Github\FG_NewReader\Lib_ICS\ClientSide\bin\Debug\itextsharp.dll
+D:\Github\FG_NewReader\Lib_ICS\ClientSide\bin\Debug\Microsoft.Web.WebView2.Core.dll
+D:\Github\FG_NewReader\Lib_ICS\ClientSide\bin\Debug\Microsoft.Web.WebView2.WinForms.dll
+D:\Github\FG_NewReader\Lib_ICS\ClientSide\bin\Debug\Microsoft.Web.WebView2.Wpf.dll
+D:\Github\FG_NewReader\Lib_ICS\ClientSide\bin\Debug\MySql.Data.dll
+D:\Github\FG_NewReader\Lib_ICS\ClientSide\bin\Debug\Newtonsoft.Json.dll
+D:\Github\FG_NewReader\Lib_ICS\ClientSide\bin\Debug\OBIDISC4NET.dll
+D:\Github\FG_NewReader\Lib_ICS\ClientSide\bin\Debug\OBIDISC4NETnative.dll
+D:\Github\FG_NewReader\Lib_ICS\ClientSide\bin\Debug\Suprema.UFDatabase.dll
+D:\Github\FG_NewReader\Lib_ICS\ClientSide\bin\Debug\System.Buffers.dll
+D:\Github\FG_NewReader\Lib_ICS\ClientSide\bin\Debug\System.Memory.dll
+D:\Github\FG_NewReader\Lib_ICS\ClientSide\bin\Debug\System.Runtime.CompilerServices.Unsafe.dll
+D:\Github\FG_NewReader\Lib_ICS\ClientSide\bin\Debug\System.ValueTuple.dll
+D:\Github\FG_NewReader\Lib_ICS\ClientSide\bin\Debug\BouncyCastle.Crypto.xml
+D:\Github\FG_NewReader\Lib_ICS\ClientSide\bin\Debug\Google.Protobuf.pdb
+D:\Github\FG_NewReader\Lib_ICS\ClientSide\bin\Debug\Google.Protobuf.xml
+D:\Github\FG_NewReader\Lib_ICS\ClientSide\bin\Debug\MySql.Data.xml
+D:\Github\FG_NewReader\Lib_ICS\ClientSide\bin\Debug\System.Buffers.xml
+D:\Github\FG_NewReader\Lib_ICS\ClientSide\bin\Debug\System.Memory.xml
+D:\Github\FG_NewReader\Lib_ICS\ClientSide\bin\Debug\System.Runtime.CompilerServices.Unsafe.xml
+D:\Github\FG_NewReader\Lib_ICS\ClientSide\bin\Debug\System.ValueTuple.xml
+D:\Github\FG_NewReader\Lib_ICS\ClientSide\bin\Debug\Interop.WMPLib.dll
+D:\Github\FG_NewReader\Lib_ICS\ClientSide\bin\Debug\AxInterop.WMPLib.dll
+D:\Github\FG_NewReader\Lib_ICS\ClientSide\obj\x86\Debug\Interop.WMPLib.dll
+D:\Github\FG_NewReader\Lib_ICS\ClientSide\obj\x86\Debug\AxInterop.WMPLib.dll
+D:\Github\FG_NewReader\Lib_ICS\ClientSide\obj\x86\Debug\ICS.csproj.ResolveComReference.cache
+D:\Github\FG_NewReader\Lib_ICS\ClientSide\obj\x86\Debug\_2CQR._2CQR.resources
+D:\Github\FG_NewReader\Lib_ICS\ClientSide\obj\x86\Debug\Report.ViewPDF.resources
+D:\Github\FG_NewReader\Lib_ICS\ClientSide\obj\x86\Debug\_2CQR.FormPeopleCounter.resources
+D:\Github\FG_NewReader\Lib_ICS\ClientSide\obj\x86\Debug\_2CQR.FormEM.resources
+D:\Github\FG_NewReader\Lib_ICS\ClientSide\obj\x86\Debug\_2CQR.FormBioEnroll.resources
+D:\Github\FG_NewReader\Lib_ICS\ClientSide\obj\x86\Debug\_2CQR.FormBiometricLogin.resources
+D:\Github\FG_NewReader\Lib_ICS\ClientSide\obj\x86\Debug\_2CQR.FormCardLogin.resources
+D:\Github\FG_NewReader\Lib_ICS\ClientSide\obj\x86\Debug\_2CQR.FormCatalog.resources
+D:\Github\FG_NewReader\Lib_ICS\ClientSide\obj\x86\Debug\_2CQR.FormConfig2.resources
+D:\Github\FG_NewReader\Lib_ICS\ClientSide\obj\x86\Debug\_2CQR.FormConfig1.resources
+D:\Github\FG_NewReader\Lib_ICS\ClientSide\obj\x86\Debug\_2CQR.FormConfig3.resources
+D:\Github\FG_NewReader\Lib_ICS\ClientSide\obj\x86\Debug\_2CQR.FormErr.resources
+D:\Github\FG_NewReader\Lib_ICS\ClientSide\obj\x86\Debug\_2CQR.FormHelp.resources
+D:\Github\FG_NewReader\Lib_ICS\ClientSide\obj\x86\Debug\_2CQR.FormLoad.resources
+D:\Github\FG_NewReader\Lib_ICS\ClientSide\obj\x86\Debug\_2CQR.FormLogin.resources
+D:\Github\FG_NewReader\Lib_ICS\ClientSide\obj\x86\Debug\_2CQR.FormMain0.resources
+D:\Github\FG_NewReader\Lib_ICS\ClientSide\obj\x86\Debug\_2CQR.FormMainPR.resources
+D:\Github\FG_NewReader\Lib_ICS\ClientSide\obj\x86\Debug\_2CQR.FormMainSes.resources
+D:\Github\FG_NewReader\Lib_ICS\ClientSide\obj\x86\Debug\_2CQR.FormMainR.resources
+D:\Github\FG_NewReader\Lib_ICS\ClientSide\obj\x86\Debug\_2CQR.FormManualDueDate.resources
+D:\Github\FG_NewReader\Lib_ICS\ClientSide\obj\x86\Debug\_2CQR.FormPolicy.resources
+D:\Github\FG_NewReader\Lib_ICS\ClientSide\obj\x86\Debug\_2CQR.FormTagging.resources
+D:\Github\FG_NewReader\Lib_ICS\ClientSide\obj\x86\Debug\_2CQR.FormMainB.resources
+D:\Github\FG_NewReader\Lib_ICS\ClientSide\obj\x86\Debug\_2CQR.FormMainA3.resources
+D:\Github\FG_NewReader\Lib_ICS\ClientSide\obj\x86\Debug\_2CQR.FormMainA1.resources
+D:\Github\FG_NewReader\Lib_ICS\ClientSide\obj\x86\Debug\_2CQR.FormMain1.resources
+D:\Github\FG_NewReader\Lib_ICS\ClientSide\obj\x86\Debug\_2CQR.FormMain2.resources
+D:\Github\FG_NewReader\Lib_ICS\ClientSide\obj\x86\Debug\_2CQR.FormMain3.resources
+D:\Github\FG_NewReader\Lib_ICS\ClientSide\obj\x86\Debug\_2CQR.FormMainL.resources
+D:\Github\FG_NewReader\Lib_ICS\ClientSide\obj\x86\Debug\_2CQR.FormPassword.resources
+D:\Github\FG_NewReader\Lib_ICS\ClientSide\obj\x86\Debug\_2CQR.FormPopUp.resources
+D:\Github\FG_NewReader\Lib_ICS\ClientSide\obj\x86\Debug\_2CQR.FormPrint.resources
+D:\Github\FG_NewReader\Lib_ICS\ClientSide\obj\x86\Debug\_2CQR.inputMethod.CardReaderMT.resources
+D:\Github\FG_NewReader\Lib_ICS\ClientSide\obj\x86\Debug\_2CQR.Layout.Layout1.resources
+D:\Github\FG_NewReader\Lib_ICS\ClientSide\obj\x86\Debug\_2CQR.Properties.Resources.resources
+D:\Github\FG_NewReader\Lib_ICS\ClientSide\obj\x86\Debug\ICS.csproj.GenerateResource.cache
+D:\Github\FG_NewReader\Lib_ICS\ClientSide\obj\x86\Debug\ICS.csproj.CoreCompileInputs.cache
+D:\Github\FG_NewReader\Lib_ICS\ClientSide\obj\x86\Debug\ICS.csproj.CopyComplete
+D:\Github\FG_NewReader\Lib_ICS\ClientSide\obj\x86\Debug\_2CQR_ICS.exe
+D:\Github\FG_NewReader\Lib_ICS\ClientSide\obj\x86\Debug\_2CQR_ICS.pdb
+D:\Github\FG_NewReader\Lib_ICS\ClientSide\obj\x86\Debug\ICS.csproj.AssemblyReference.cache
+D:\Vignesh\D Folder\GitProject\Final_Backup\New FG Reader\Lib_ICS\ClientSide\bin\Debug\_2CQR_ICS.exe.config
+D:\Vignesh\D Folder\GitProject\Final_Backup\New FG Reader\Lib_ICS\ClientSide\bin\Debug\_2CQR_ICS.exe
+D:\Vignesh\D Folder\GitProject\Final_Backup\New FG Reader\Lib_ICS\ClientSide\bin\Debug\_2CQR_ICS.pdb
+D:\Vignesh\D Folder\GitProject\Final_Backup\New FG Reader\Lib_ICS\ClientSide\bin\Debug\2CQRReports.dll
+D:\Vignesh\D Folder\GitProject\Final_Backup\New FG Reader\Lib_ICS\ClientSide\bin\Debug\AxInterop.AcroPDFLib.dll
+D:\Vignesh\D Folder\GitProject\Final_Backup\New FG Reader\Lib_ICS\ClientSide\bin\Debug\BouncyCastle.Crypto.dll
+D:\Vignesh\D Folder\GitProject\Final_Backup\New FG Reader\Lib_ICS\ClientSide\bin\Debug\ClosedXML.dll
+D:\Vignesh\D Folder\GitProject\Final_Backup\New FG Reader\Lib_ICS\ClientSide\bin\Debug\DocumentFormat.OpenXml.dll
+D:\Vignesh\D Folder\GitProject\Final_Backup\New FG Reader\Lib_ICS\ClientSide\bin\Debug\ExcelNumberFormat.dll
+D:\Vignesh\D Folder\GitProject\Final_Backup\New FG Reader\Lib_ICS\ClientSide\bin\Debug\getepay-sdk.dll
+D:\Vignesh\D Folder\GitProject\Final_Backup\New FG Reader\Lib_ICS\ClientSide\bin\Debug\Google.Protobuf.dll
+D:\Vignesh\D Folder\GitProject\Final_Backup\New FG Reader\Lib_ICS\ClientSide\bin\Debug\Interop.Zigzagee.HFReader.dll
+D:\Vignesh\D Folder\GitProject\Final_Backup\New FG Reader\Lib_ICS\ClientSide\bin\Debug\itextsharp.dll
+D:\Vignesh\D Folder\GitProject\Final_Backup\New FG Reader\Lib_ICS\ClientSide\bin\Debug\Microsoft.Web.WebView2.Core.dll
+D:\Vignesh\D Folder\GitProject\Final_Backup\New FG Reader\Lib_ICS\ClientSide\bin\Debug\Microsoft.Web.WebView2.WinForms.dll
+D:\Vignesh\D Folder\GitProject\Final_Backup\New FG Reader\Lib_ICS\ClientSide\bin\Debug\Microsoft.Web.WebView2.Wpf.dll
+D:\Vignesh\D Folder\GitProject\Final_Backup\New FG Reader\Lib_ICS\ClientSide\bin\Debug\MySql.Data.dll
+D:\Vignesh\D Folder\GitProject\Final_Backup\New FG Reader\Lib_ICS\ClientSide\bin\Debug\Newtonsoft.Json.dll
+D:\Vignesh\D Folder\GitProject\Final_Backup\New FG Reader\Lib_ICS\ClientSide\bin\Debug\OBIDISC4NET.dll
+D:\Vignesh\D Folder\GitProject\Final_Backup\New FG Reader\Lib_ICS\ClientSide\bin\Debug\OBIDISC4NETnative.dll
+D:\Vignesh\D Folder\GitProject\Final_Backup\New FG Reader\Lib_ICS\ClientSide\bin\Debug\Suprema.UFDatabase.dll
+D:\Vignesh\D Folder\GitProject\Final_Backup\New FG Reader\Lib_ICS\ClientSide\bin\Debug\System.Buffers.dll
+D:\Vignesh\D Folder\GitProject\Final_Backup\New FG Reader\Lib_ICS\ClientSide\bin\Debug\System.Memory.dll
+D:\Vignesh\D Folder\GitProject\Final_Backup\New FG Reader\Lib_ICS\ClientSide\bin\Debug\System.Runtime.CompilerServices.Unsafe.dll
+D:\Vignesh\D Folder\GitProject\Final_Backup\New FG Reader\Lib_ICS\ClientSide\bin\Debug\System.ValueTuple.dll
+D:\Vignesh\D Folder\GitProject\Final_Backup\New FG Reader\Lib_ICS\ClientSide\bin\Debug\BouncyCastle.Crypto.xml
+D:\Vignesh\D Folder\GitProject\Final_Backup\New FG Reader\Lib_ICS\ClientSide\bin\Debug\Google.Protobuf.pdb
+D:\Vignesh\D Folder\GitProject\Final_Backup\New FG Reader\Lib_ICS\ClientSide\bin\Debug\Google.Protobuf.xml
+D:\Vignesh\D Folder\GitProject\Final_Backup\New FG Reader\Lib_ICS\ClientSide\bin\Debug\MySql.Data.xml
+D:\Vignesh\D Folder\GitProject\Final_Backup\New FG Reader\Lib_ICS\ClientSide\bin\Debug\System.Buffers.xml
+D:\Vignesh\D Folder\GitProject\Final_Backup\New FG Reader\Lib_ICS\ClientSide\bin\Debug\System.Memory.xml
+D:\Vignesh\D Folder\GitProject\Final_Backup\New FG Reader\Lib_ICS\ClientSide\bin\Debug\System.Runtime.CompilerServices.Unsafe.xml
+D:\Vignesh\D Folder\GitProject\Final_Backup\New FG Reader\Lib_ICS\ClientSide\bin\Debug\System.ValueTuple.xml
+D:\Vignesh\D Folder\GitProject\Final_Backup\New FG Reader\Lib_ICS\ClientSide\bin\Debug\Interop.WMPLib.dll
+D:\Vignesh\D Folder\GitProject\Final_Backup\New FG Reader\Lib_ICS\ClientSide\bin\Debug\AxInterop.WMPLib.dll
+D:\Vignesh\D Folder\GitProject\Final_Backup\New FG Reader\Lib_ICS\ClientSide\obj\x86\Debug\ICS.csproj.AssemblyReference.cache
+D:\Vignesh\D Folder\GitProject\Final_Backup\New FG Reader\Lib_ICS\ClientSide\obj\x86\Debug\Interop.WMPLib.dll
+D:\Vignesh\D Folder\GitProject\Final_Backup\New FG Reader\Lib_ICS\ClientSide\obj\x86\Debug\AxInterop.WMPLib.dll
+D:\Vignesh\D Folder\GitProject\Final_Backup\New FG Reader\Lib_ICS\ClientSide\obj\x86\Debug\ICS.csproj.ResolveComReference.cache
+D:\Vignesh\D Folder\GitProject\Final_Backup\New FG Reader\Lib_ICS\ClientSide\obj\x86\Debug\_2CQR._2CQR.resources
+D:\Vignesh\D Folder\GitProject\Final_Backup\New FG Reader\Lib_ICS\ClientSide\obj\x86\Debug\Report.ViewPDF.resources
+D:\Vignesh\D Folder\GitProject\Final_Backup\New FG Reader\Lib_ICS\ClientSide\obj\x86\Debug\_2CQR.FormPeopleCounter.resources
+D:\Vignesh\D Folder\GitProject\Final_Backup\New FG Reader\Lib_ICS\ClientSide\obj\x86\Debug\_2CQR.FormEM.resources
+D:\Vignesh\D Folder\GitProject\Final_Backup\New FG Reader\Lib_ICS\ClientSide\obj\x86\Debug\_2CQR.FormBioEnroll.resources
+D:\Vignesh\D Folder\GitProject\Final_Backup\New FG Reader\Lib_ICS\ClientSide\obj\x86\Debug\_2CQR.FormBiometricLogin.resources
+D:\Vignesh\D Folder\GitProject\Final_Backup\New FG Reader\Lib_ICS\ClientSide\obj\x86\Debug\_2CQR.FormCardLogin.resources
+D:\Vignesh\D Folder\GitProject\Final_Backup\New FG Reader\Lib_ICS\ClientSide\obj\x86\Debug\_2CQR.FormCatalog.resources
+D:\Vignesh\D Folder\GitProject\Final_Backup\New FG Reader\Lib_ICS\ClientSide\obj\x86\Debug\_2CQR.FormConfig2.resources
+D:\Vignesh\D Folder\GitProject\Final_Backup\New FG Reader\Lib_ICS\ClientSide\obj\x86\Debug\_2CQR.FormConfig1.resources
+D:\Vignesh\D Folder\GitProject\Final_Backup\New FG Reader\Lib_ICS\ClientSide\obj\x86\Debug\_2CQR.FormConfig3.resources
+D:\Vignesh\D Folder\GitProject\Final_Backup\New FG Reader\Lib_ICS\ClientSide\obj\x86\Debug\_2CQR.FormErr.resources
+D:\Vignesh\D Folder\GitProject\Final_Backup\New FG Reader\Lib_ICS\ClientSide\obj\x86\Debug\_2CQR.FormHelp.resources
+D:\Vignesh\D Folder\GitProject\Final_Backup\New FG Reader\Lib_ICS\ClientSide\obj\x86\Debug\_2CQR.FormLoad.resources
+D:\Vignesh\D Folder\GitProject\Final_Backup\New FG Reader\Lib_ICS\ClientSide\obj\x86\Debug\_2CQR.FormLogin.resources
+D:\Vignesh\D Folder\GitProject\Final_Backup\New FG Reader\Lib_ICS\ClientSide\obj\x86\Debug\_2CQR.FormMain0.resources
+D:\Vignesh\D Folder\GitProject\Final_Backup\New FG Reader\Lib_ICS\ClientSide\obj\x86\Debug\_2CQR.FormMainPR.resources
+D:\Vignesh\D Folder\GitProject\Final_Backup\New FG Reader\Lib_ICS\ClientSide\obj\x86\Debug\_2CQR.FormMainSes.resources
+D:\Vignesh\D Folder\GitProject\Final_Backup\New FG Reader\Lib_ICS\ClientSide\obj\x86\Debug\_2CQR.FormMainR.resources
+D:\Vignesh\D Folder\GitProject\Final_Backup\New FG Reader\Lib_ICS\ClientSide\obj\x86\Debug\_2CQR.FormManualDueDate.resources
+D:\Vignesh\D Folder\GitProject\Final_Backup\New FG Reader\Lib_ICS\ClientSide\obj\x86\Debug\_2CQR.FormPolicy.resources
+D:\Vignesh\D Folder\GitProject\Final_Backup\New FG Reader\Lib_ICS\ClientSide\obj\x86\Debug\_2CQR.FormTagging.resources
+D:\Vignesh\D Folder\GitProject\Final_Backup\New FG Reader\Lib_ICS\ClientSide\obj\x86\Debug\_2CQR.FormMainB.resources
+D:\Vignesh\D Folder\GitProject\Final_Backup\New FG Reader\Lib_ICS\ClientSide\obj\x86\Debug\_2CQR.FormMainA3.resources
+D:\Vignesh\D Folder\GitProject\Final_Backup\New FG Reader\Lib_ICS\ClientSide\obj\x86\Debug\_2CQR.FormMainA1.resources
+D:\Vignesh\D Folder\GitProject\Final_Backup\New FG Reader\Lib_ICS\ClientSide\obj\x86\Debug\_2CQR.FormMain1.resources
+D:\Vignesh\D Folder\GitProject\Final_Backup\New FG Reader\Lib_ICS\ClientSide\obj\x86\Debug\_2CQR.FormMain2.resources
+D:\Vignesh\D Folder\GitProject\Final_Backup\New FG Reader\Lib_ICS\ClientSide\obj\x86\Debug\_2CQR.FormMain3.resources
+D:\Vignesh\D Folder\GitProject\Final_Backup\New FG Reader\Lib_ICS\ClientSide\obj\x86\Debug\_2CQR.FormMainL.resources
+D:\Vignesh\D Folder\GitProject\Final_Backup\New FG Reader\Lib_ICS\ClientSide\obj\x86\Debug\_2CQR.FormPassword.resources
+D:\Vignesh\D Folder\GitProject\Final_Backup\New FG Reader\Lib_ICS\ClientSide\obj\x86\Debug\_2CQR.FormPopUp.resources
+D:\Vignesh\D Folder\GitProject\Final_Backup\New FG Reader\Lib_ICS\ClientSide\obj\x86\Debug\_2CQR.FormPrint.resources
+D:\Vignesh\D Folder\GitProject\Final_Backup\New FG Reader\Lib_ICS\ClientSide\obj\x86\Debug\_2CQR.inputMethod.CardReaderMT.resources
+D:\Vignesh\D Folder\GitProject\Final_Backup\New FG Reader\Lib_ICS\ClientSide\obj\x86\Debug\_2CQR.Layout.Layout1.resources
+D:\Vignesh\D Folder\GitProject\Final_Backup\New FG Reader\Lib_ICS\ClientSide\obj\x86\Debug\_2CQR.Properties.Resources.resources
+D:\Vignesh\D Folder\GitProject\Final_Backup\New FG Reader\Lib_ICS\ClientSide\obj\x86\Debug\ICS.csproj.GenerateResource.cache
+D:\Vignesh\D Folder\GitProject\Final_Backup\New FG Reader\Lib_ICS\ClientSide\obj\x86\Debug\ICS.csproj.CoreCompileInputs.cache
+D:\Vignesh\D Folder\GitProject\Final_Backup\New FG Reader\Lib_ICS\ClientSide\obj\x86\Debug\ICS.csproj.CopyComplete
+D:\Vignesh\D Folder\GitProject\Final_Backup\New FG Reader\Lib_ICS\ClientSide\obj\x86\Debug\_2CQR_ICS.exe
+D:\Vignesh\D Folder\GitProject\Final_Backup\New FG Reader\Lib_ICS\ClientSide\obj\x86\Debug\_2CQR_ICS.pdb
+C:\Users\DELL\Music\EG\Lib_ICS\ClientSide\bin\Debug\_2CQR_ICS.exe.config
+C:\Users\DELL\Music\EG\Lib_ICS\ClientSide\bin\Debug\_2CQR_ICS.exe
+C:\Users\DELL\Music\EG\Lib_ICS\ClientSide\bin\Debug\_2CQR_ICS.pdb
+C:\Users\DELL\Music\EG\Lib_ICS\ClientSide\bin\Debug\2CQRReports.dll
+C:\Users\DELL\Music\EG\Lib_ICS\ClientSide\bin\Debug\AxInterop.AcroPDFLib.dll
+C:\Users\DELL\Music\EG\Lib_ICS\ClientSide\bin\Debug\BouncyCastle.Crypto.dll
+C:\Users\DELL\Music\EG\Lib_ICS\ClientSide\bin\Debug\ClosedXML.dll
+C:\Users\DELL\Music\EG\Lib_ICS\ClientSide\bin\Debug\DocumentFormat.OpenXml.dll
+C:\Users\DELL\Music\EG\Lib_ICS\ClientSide\bin\Debug\ExcelNumberFormat.dll
+C:\Users\DELL\Music\EG\Lib_ICS\ClientSide\bin\Debug\getepay-sdk.dll
+C:\Users\DELL\Music\EG\Lib_ICS\ClientSide\bin\Debug\Google.Protobuf.dll
+C:\Users\DELL\Music\EG\Lib_ICS\ClientSide\bin\Debug\Interop.Zigzagee.HFReader.dll
+C:\Users\DELL\Music\EG\Lib_ICS\ClientSide\bin\Debug\itextsharp.dll
+C:\Users\DELL\Music\EG\Lib_ICS\ClientSide\bin\Debug\Microsoft.Web.WebView2.Core.dll
+C:\Users\DELL\Music\EG\Lib_ICS\ClientSide\bin\Debug\Microsoft.Web.WebView2.WinForms.dll
+C:\Users\DELL\Music\EG\Lib_ICS\ClientSide\bin\Debug\Microsoft.Web.WebView2.Wpf.dll
+C:\Users\DELL\Music\EG\Lib_ICS\ClientSide\bin\Debug\MySql.Data.dll
+C:\Users\DELL\Music\EG\Lib_ICS\ClientSide\bin\Debug\Newtonsoft.Json.dll
+C:\Users\DELL\Music\EG\Lib_ICS\ClientSide\bin\Debug\OBIDISC4NET.dll
+C:\Users\DELL\Music\EG\Lib_ICS\ClientSide\bin\Debug\OBIDISC4NETnative.dll
+C:\Users\DELL\Music\EG\Lib_ICS\ClientSide\bin\Debug\Suprema.UFDatabase.dll
+C:\Users\DELL\Music\EG\Lib_ICS\ClientSide\bin\Debug\System.Buffers.dll
+C:\Users\DELL\Music\EG\Lib_ICS\ClientSide\bin\Debug\System.Memory.dll
+C:\Users\DELL\Music\EG\Lib_ICS\ClientSide\bin\Debug\System.Runtime.CompilerServices.Unsafe.dll
+C:\Users\DELL\Music\EG\Lib_ICS\ClientSide\bin\Debug\System.ValueTuple.dll
+C:\Users\DELL\Music\EG\Lib_ICS\ClientSide\bin\Debug\BouncyCastle.Crypto.xml
+C:\Users\DELL\Music\EG\Lib_ICS\ClientSide\bin\Debug\Google.Protobuf.pdb
+C:\Users\DELL\Music\EG\Lib_ICS\ClientSide\bin\Debug\Google.Protobuf.xml
+C:\Users\DELL\Music\EG\Lib_ICS\ClientSide\bin\Debug\MySql.Data.xml
+C:\Users\DELL\Music\EG\Lib_ICS\ClientSide\bin\Debug\System.Buffers.xml
+C:\Users\DELL\Music\EG\Lib_ICS\ClientSide\bin\Debug\System.Memory.xml
+C:\Users\DELL\Music\EG\Lib_ICS\ClientSide\bin\Debug\System.Runtime.CompilerServices.Unsafe.xml
+C:\Users\DELL\Music\EG\Lib_ICS\ClientSide\bin\Debug\System.ValueTuple.xml
+C:\Users\DELL\Music\EG\Lib_ICS\ClientSide\bin\Debug\Interop.WMPLib.dll
+C:\Users\DELL\Music\EG\Lib_ICS\ClientSide\bin\Debug\AxInterop.WMPLib.dll
+C:\Users\DELL\Music\EG\Lib_ICS\ClientSide\obj\x86\Debug\Interop.WMPLib.dll
+C:\Users\DELL\Music\EG\Lib_ICS\ClientSide\obj\x86\Debug\AxInterop.WMPLib.dll
+C:\Users\DELL\Music\EG\Lib_ICS\ClientSide\obj\x86\Debug\ICS.csproj.ResolveComReference.cache
+C:\Users\DELL\Music\EG\Lib_ICS\ClientSide\obj\x86\Debug\_2CQR._2CQR.resources
+C:\Users\DELL\Music\EG\Lib_ICS\ClientSide\obj\x86\Debug\Report.ViewPDF.resources
+C:\Users\DELL\Music\EG\Lib_ICS\ClientSide\obj\x86\Debug\_2CQR.FormPeopleCounter.resources
+C:\Users\DELL\Music\EG\Lib_ICS\ClientSide\obj\x86\Debug\_2CQR.FormEM.resources
+C:\Users\DELL\Music\EG\Lib_ICS\ClientSide\obj\x86\Debug\_2CQR.FormBioEnroll.resources
+C:\Users\DELL\Music\EG\Lib_ICS\ClientSide\obj\x86\Debug\_2CQR.FormBiometricLogin.resources
+C:\Users\DELL\Music\EG\Lib_ICS\ClientSide\obj\x86\Debug\_2CQR.FormCardLogin.resources
+C:\Users\DELL\Music\EG\Lib_ICS\ClientSide\obj\x86\Debug\_2CQR.FormCatalog.resources
+C:\Users\DELL\Music\EG\Lib_ICS\ClientSide\obj\x86\Debug\_2CQR.FormConfig2.resources
+C:\Users\DELL\Music\EG\Lib_ICS\ClientSide\obj\x86\Debug\_2CQR.FormConfig1.resources
+C:\Users\DELL\Music\EG\Lib_ICS\ClientSide\obj\x86\Debug\_2CQR.FormConfig3.resources
+C:\Users\DELL\Music\EG\Lib_ICS\ClientSide\obj\x86\Debug\_2CQR.FormErr.resources
+C:\Users\DELL\Music\EG\Lib_ICS\ClientSide\obj\x86\Debug\_2CQR.FormHelp.resources
+C:\Users\DELL\Music\EG\Lib_ICS\ClientSide\obj\x86\Debug\_2CQR.FormLoad.resources
+C:\Users\DELL\Music\EG\Lib_ICS\ClientSide\obj\x86\Debug\_2CQR.FormLogin.resources
+C:\Users\DELL\Music\EG\Lib_ICS\ClientSide\obj\x86\Debug\_2CQR.FormMain0.resources
+C:\Users\DELL\Music\EG\Lib_ICS\ClientSide\obj\x86\Debug\_2CQR.FormMainPR.resources
+C:\Users\DELL\Music\EG\Lib_ICS\ClientSide\obj\x86\Debug\_2CQR.FormMainSes.resources
+C:\Users\DELL\Music\EG\Lib_ICS\ClientSide\obj\x86\Debug\_2CQR.FormMainR.resources
+C:\Users\DELL\Music\EG\Lib_ICS\ClientSide\obj\x86\Debug\_2CQR.FormManualDueDate.resources
+C:\Users\DELL\Music\EG\Lib_ICS\ClientSide\obj\x86\Debug\_2CQR.FormPolicy.resources
+C:\Users\DELL\Music\EG\Lib_ICS\ClientSide\obj\x86\Debug\_2CQR.FormTagging.resources
+C:\Users\DELL\Music\EG\Lib_ICS\ClientSide\obj\x86\Debug\_2CQR.FormMainB.resources
+C:\Users\DELL\Music\EG\Lib_ICS\ClientSide\obj\x86\Debug\_2CQR.FormMainA3.resources
+C:\Users\DELL\Music\EG\Lib_ICS\ClientSide\obj\x86\Debug\_2CQR.FormMainA1.resources
+C:\Users\DELL\Music\EG\Lib_ICS\ClientSide\obj\x86\Debug\_2CQR.FormMain1.resources
+C:\Users\DELL\Music\EG\Lib_ICS\ClientSide\obj\x86\Debug\_2CQR.FormMain2.resources
+C:\Users\DELL\Music\EG\Lib_ICS\ClientSide\obj\x86\Debug\_2CQR.FormMain3.resources
+C:\Users\DELL\Music\EG\Lib_ICS\ClientSide\obj\x86\Debug\_2CQR.FormMainL.resources
+C:\Users\DELL\Music\EG\Lib_ICS\ClientSide\obj\x86\Debug\_2CQR.FormPassword.resources
+C:\Users\DELL\Music\EG\Lib_ICS\ClientSide\obj\x86\Debug\_2CQR.FormPopUp.resources
+C:\Users\DELL\Music\EG\Lib_ICS\ClientSide\obj\x86\Debug\_2CQR.FormPrint.resources
+C:\Users\DELL\Music\EG\Lib_ICS\ClientSide\obj\x86\Debug\_2CQR.inputMethod.CardReaderMT.resources
+C:\Users\DELL\Music\EG\Lib_ICS\ClientSide\obj\x86\Debug\_2CQR.Layout.Layout1.resources
+C:\Users\DELL\Music\EG\Lib_ICS\ClientSide\obj\x86\Debug\_2CQR.Properties.Resources.resources
+C:\Users\DELL\Music\EG\Lib_ICS\ClientSide\obj\x86\Debug\ICS.csproj.GenerateResource.cache
+C:\Users\DELL\Music\EG\Lib_ICS\ClientSide\obj\x86\Debug\ICS.csproj.CoreCompileInputs.cache
+C:\Users\DELL\Music\EG\Lib_ICS\ClientSide\obj\x86\Debug\_2CQR_ICS.exe
+C:\Users\DELL\Music\EG\Lib_ICS\ClientSide\obj\x86\Debug\_2CQR_ICS.pdb
+C:\Users\DELL\Music\EG\Lib_ICS\ClientSide\obj\x86\Debug\ICS.csproj.AssemblyReference.cache
+C:\Users\DELL\Music\EG\Lib_ICS\ClientSide\bin\Debug\2CQRSl.dll
+C:\Users\DELL\Music\EG\Lib_ICS\ClientSide\obj\x86\Debug\_2CQR_ICS.exe.config
+C:\Users\DELL\Music\EG\Lib_ICS\ClientSide\obj\x86\Debug\ICS.csproj.Up2Date
